@@ -1,4 +1,4 @@
-[[https://github.com/pi-bot/pioneers/blob/master/imgs/electricity.webp|alt=Electricity]]
+[[https://github.com/pi-bot/pioneers/blob/master/imgs/electricity.jpg|alt=Electricity]]
 Before continuing with our next circuit it's important to grasps a few basics of electricity that will go a long way in helping develop a good understanding of electronics.  
 [[https://github.com/pi-bot/pioneers/blob/master/imgs/ohmslaw1.jpg|alt=ohmsLaw]]
 
