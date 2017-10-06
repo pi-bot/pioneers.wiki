@@ -1,4 +1,4 @@
-## Step 1: Let there be light
+## Step 1: Connection
 Place the breadboard in the center of the PiBot board then begin this exercise by connecting the **V+** power pin (indicated by a (+) on the top-left pin-out) to the top-left pin of the breadboard. 
 [[https://github.com/pi-bot/pioneers/blob/master/imgs/Pioneer0_bb.png|alt=piBot-step-0]]
 
@@ -9,20 +9,31 @@ A breadboard allows you to make electronic circuits with out soldering or making
 
 Notice that the conductive strips of the breadboard repeat in vertical columns and that there is also an electrical break between the top of the breadboard and the bottom.  Each point of the breadboard can be addressed with the top rows being assigned the letter 'A' and rows descending through the alphabet all the way through to the last row represented by  'J'.  The columns are addressed from '1' on the far left all the way to '17'on the far right.  Our first circuit  then has the following 
 
- **connections:**
+## Step 2: Complete Connections 
 
-- red wire connected from V+ (marked +) to the top-left 'A1' node of the breadboard.  
+Now that you understand how a breadboard works complete your first circuit with the following connections:
+  
 - a resistor connected from node B1 to B5. 
-- an Led connected from C5 to C6 
+- an LED connected from C5 to C6 
 - a black wire connected from D5 to F8 
-- Finally a wire connected from J8 to the Gnd Pin.
+- finally a wire connected from J8 to the Gnd Pin.
 
 [[https://github.com/pi-bot/pioneers/blob/master/imgs/P1-1.png|alt=piBot-step-1]]
 
 The V+ is the power supply pin for our circuit and if measured will be at a regulated 3.3V.  
 The circuit [ground](https://en.wikipedia.org/wiki/Ground_(electricity)) marked **GND** completes the return path for the electric current and has a reference point of 0V. 
 
-Before you go ahead and built the circuit the final thing to note is that the LED has a positive side and an negative side. It's important to connected its longer leg (positive) to the **V+** side and its shorter leg (negative) to **Gnd**.  The reason for this is in its name- Diodes receive current in only one direction and we'll cover this in more detail later.  For now set up the circuit as below  and make sure that your light turns on! (N.B. board needs also to be powered first either from the battery  (power switch to the right) or from a 5V supply to the mini- usb connector) 
+Before you add power and test the circuit please make sure that your LED is connected the right way round.  You may have noticed that each LED has a longer leg and this indicates it's positive pole. It's important to connected its longer leg (positive) to the **V+** side of the circuit and its shorter leg (negative) to **Gnd** side of the circuit.  The reason for this is in the components name- Diode. (LED an acronym for Light Emitting Diode). Diodes allow current to pass in  only one direction and we'll cover this in more detail later.  For now providing you LED's connected right your ready to turn your circuit on.   
+
+#### Notes on Power 
+The board can be powered either from: 
+1. Its battery. Battery needs to be connected and charged and the switch moved to the right. 
+2. Power through its onboard connector (5V supply to the mini- usb connector) 
+3. Power through the Raspberry Pi
+
+The best option for these exercises is to power from its on-board connector. 
+
+
 
 
 ### So what's going on? 
