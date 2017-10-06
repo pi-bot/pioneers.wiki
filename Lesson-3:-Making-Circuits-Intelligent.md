@@ -2,7 +2,7 @@ Lesson 1 explored basic electronics and physics and uses nothing of the power of
 
 Instead of taking power from the V+ power pin this next step will be to use one of the micro-controller pins as the power source. This then means we can control the power to the LED programmatically that will give a number of advantages as we will see. 
 
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/P1-1.png" width="100%" align="center">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/P1-2.png" width="100%" align="center">
 
 The above circuit is connected then to to 
 
