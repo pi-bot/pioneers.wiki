@@ -7,7 +7,8 @@ By now your robot should be built and your ready to get stuck into finding out w
 ### Electronics Course Purpose
 The PiBot breadboard and simple components will be used to **learn-by-doing** in order to gain *robot powers* strong  enough to take over the world (or a least your living room). 
 
- Starting from the basics of controlling a single LED we'll progressively learn each of the building blocks of electronics and how they are useful to robotics. This will then serve as a foundation in learning to command every part of the robot and what an ongoing practice of exploration and DIY robotics. 
+ Starting from the basics of controlling a single LED we'll progressively learn each of the building blocks of electronics and how they are useful to robotics. This will then serve as a foundation in learning to command every part of the robot. The aim of the PiBot is to spark an ongoing interest in technology exploration and I hope DIY robotic projects of your own. 
+
 
 ### Electronics Course Content
 The lessons of the course and listed in the menu to the right
