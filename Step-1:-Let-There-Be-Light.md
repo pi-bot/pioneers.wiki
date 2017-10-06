@@ -1,5 +1,5 @@
 ## Step 1: Let there be light
-Start this exercise by connecting the **V+** power pin (indicated by a (+) on the top-left pin-out) to the top-left pin of  the breadboard. 
+Place the breadboard in the center of the PiBot board then begin this exercise by connecting the **V+** power pin (indicated by a (+) on the top-left pin-out) to the top-left pin of the breadboard. 
 [[https://github.com/pi-bot/pioneers/blob/master/imgs/Pioneer0_bb.png|alt=piBot-step-0]]
 
 ### How does a breadboard work?
