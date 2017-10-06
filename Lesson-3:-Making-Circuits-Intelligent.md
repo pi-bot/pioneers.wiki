@@ -1,0 +1,34 @@
+Lesson 1 explored basic electronics and physics and uses nothing of the power of the Raspberry Pi or PiBot micro-controller.   The PiBot takes advantage of two sophisticated and capable computer systems however, and both can be used to control and interact with any computer circuit you create. This lesson will cover how to control the LED circuit from both the Raspberry Pi and the embedded micro-controller and also explain a little of how they both work. 
+
+Instead of taking power from the V+ power pin this next step will be to use one of the micro-controller pins as the power source. This then means we can control the power to the LED programmatically that will give a number of advantages as we will see. 
+
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/P1-1.png" width="100%" align="center">
+
+The above circuit is connected then to to 
+
+The one change in this lesson is to control the power of the leds from the on-boards computers IO pins instead of a constant power source. 
+
+
+The raspberry Pi has 28 IO pins to control whilst the onboard microcontroller has about 20. This guide will essentially show you how to control both the IP from the Pi And The microcontroller.
+
+Microcontrollers are complete computer systems-on-a-chip designed for measurement, command, and control. In this first step we'll place  an illuminating LED into a circuit and use the microcontroller to control it. 
+### Differences between the micro-controllers and full OS computers
+Before making a circuit though lets look at the basic differences of the Raspberry Pi and arduino based micro-controller.
+
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/boxing-ring.png" width="100%" align="center">
+
+The two computing elements in the PiBot represent two very different kinds of computers. The Raspberry Pi now in its third generation has four processing cores as well as a dedicated GPU (graphics processing unit) and 1 GB of memory. Its capable of being used as a regular desktop computer and feature a full Linux operating system with access to thousands of different software applications for pretty much anything you can think of. The Raspberry Pi system is multi-threaded and flexible running many software languages at several different levels. 
+
+The embedded micro-controller however is a different kind of system altogether. It is single core and only has 32KB of memory. It has limited 
+
+
+ <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/boxing-ring.png" width="100%" align="center">
+
+ 
+   
+
+
+
+
+ 
+
