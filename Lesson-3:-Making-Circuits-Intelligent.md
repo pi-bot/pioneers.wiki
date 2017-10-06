@@ -25,7 +25,7 @@ The two computing elements in the PiBot represent two very different kinds of co
 The embedded micro-controller however is a different kind of system altogether. It is single core and only has 32KB of memory. It has limited 
 
 
- <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/boxing-ring.png" width="100%" align="center">
+ <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/RPi_Arduino_Love.png" width="100%" align="center">
 
  
    
