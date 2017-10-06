@@ -1,5 +1,6 @@
 ## Step 1: Let there be light
-Start this exercise by connecting **V+** power pin (indicated by a (+) on the top-left pin-out) to the top row of the breadboard. 
+Start this exercise by connecting the **V+** power pin (indicated by a (+) on the top-left pin-out) to the top-left pin of  the breadboard. 
+[[https://github.com/pi-bot/pioneers/blob/master/imgs/Pioneer0_bb.png|alt=piBot-step-0]]
 
 ### How does a breadboard work?
 A breadboard allows you to make electronic circuits with out soldering or making any permanent connections. It is ideal for making prototypes and testing designs. Underneath the cover of the breadboard are a number of metal strips that the pins of devices slot into.
@@ -16,7 +17,7 @@ Notice that the conductive strips of the breadboard repeat in vertical columns a
 - a black wire connected from D5 to F8 
 - Finally a wire connected from J8 to the Gnd Pin.
 
-[[https://github.com/pi-bot/pioneers/blob/master/imgs/P1-1.png|alt=pibot-lesson-1]]
+[[https://github.com/pi-bot/pioneers/blob/master/imgs/P1-1.png|alt=piBot-step-1]]
 
 The V+ is the power supply pin for our circuit and if measured will be at a regulated 3.3V.  
 The circuit [ground](https://en.wikipedia.org/wiki/Ground_(electricity)) marked **GND** completes the return path for the electric current and has a reference point of 0V. 
