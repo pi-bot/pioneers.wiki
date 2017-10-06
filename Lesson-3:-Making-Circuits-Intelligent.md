@@ -4,7 +4,10 @@ Instead of taking power from the V+ power pin this next step will be to use one 
 
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/P1-2.png" width="100%" align="center">
 
-The above circuit is connected then to to 
+### Connecting to the microcoller
+The micro-controller on the PiBot board is interfaced with directly from the Raspberry Pi operating system. The way to access it is to but up the Raspberry Pi and open the Arduino IDE from the desktop.  
+
+circuit is connected then to to 
 
 The one change in this lesson is to control the power of the leds from the on-boards computers IO pins instead of a constant power source. 
 
