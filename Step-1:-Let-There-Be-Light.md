@@ -8,12 +8,12 @@ This exercise requires connecting V+ (indicated by a (+) on the top right pin-ou
 - a black wire connected from D5 to F8 
 - Finally a wire connected from J8 to the Gnd Pin.
 
+[[https://github.com/pi-bot/pioneers/blob/master/imgs/P1-1.png|alt=pibot-lesson-1]]
+
 The V+ is the power supply pin for our circuit and if measured will be at a regulated 3.3V.  
 The circuit [ground](https://en.wikipedia.org/wiki/Ground_(electricity)) marked **GND** completes the return path for the electric current and has a reference point of 0V. 
 
-Before you go ahead and built the circuit the final thing to note is that the LED has a positive side and an negative side. It's important to connected its longer leg (positive) to the V+ side and its shorter leg (negative) to Gnd.  The reason for this is in its name- Diodes receive current in only one direction and we'll cover this in more detail later.  For now set up the circuit as below  and make sure that your light turns on! (N.B. board needs also to be powered first either from the battery  (power switch to the right) or from a 5V supply to the mini- usb connector) 
-
-[[https://github.com/pi-bot/pioneers/blob/master/imgs/P1-1.png|alt=pibot-lesson-1]]
+Before you go ahead and built the circuit the final thing to note is that the LED has a positive side and an negative side. It's important to connected its longer leg (positive) to the **V+** side and its shorter leg (negative) to **Gnd**.  The reason for this is in its name- Diodes receive current in only one direction and we'll cover this in more detail later.  For now set up the circuit as below  and make sure that your light turns on! (N.B. board needs also to be powered first either from the battery  (power switch to the right) or from a 5V supply to the mini- usb connector) 
 
 
 ### So what's going on? 
