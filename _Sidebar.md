@@ -8,7 +8,7 @@
 
 [[Lesson-3:-Making-Circuits-Intelligent]]
 
-[[4: Human Interaction]]
+[[4: Blinking With the Raspberry Pi]]
 
 [[5: Sensing the world]]
 
