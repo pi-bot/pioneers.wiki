@@ -49,6 +49,28 @@ Now that you have run the blink program and have verified your the Raspberry Pi'
 
 What do you think will be the easiest way to do this?  Like the learning of most technology it often makes a lot of sense to copy and modify rather than trying to do everything yourself.  This principle is at the core of the open-source software movement and is also the dominant principle used in technological development generally.  
 
+```
+/*
+  Blink: Turns an LED on for one second, then off for one second, repeatedly.
+  This example code is in the public domain.
+  http://www.arduino.cc/en/Tutorial/Blink
+*/
+
+// the setup function runs once when you press reset or power the board
+void setup() {
+const int redPin = 20;
+  pinMode(redPin, OUTPUT);
+}
+
+// the loop function runs over and over again forever
+void loop() {
+  digitalWrite(redPin, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(1000);                       // wait for a second
+  digitalWrite(redPin, LOW);    // turn the LED off by making the voltage LOW
+  delay(1000);                       // wait for a second
+}
+```
+
 
 
 
