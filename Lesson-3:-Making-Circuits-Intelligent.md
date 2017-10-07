@@ -1,4 +1,4 @@
-Lesson 1 explored basic electronics and physics and uses nothing of the power of the Raspberry Pi or PiBot micro-controller.   The PiBot takes advantage of two sophisticated and capable computer systems however, and both can be used to control and interact with any computer circuit you create. This lesson will cover how to control the LED circuit from both the Raspberry Pi and the embedded micro-controller and also explain a little of how they both work. 
+Lesson 1 explored basic electronics and physics and uses none of capabilities of the Raspberry Pi or the onboard micro-controller.   The PiBot takes advantage of two sophisticated and capable computer systems and both can be used to control and interact with any computer circuit you create. This lesson will cover how to control the LED circuit from both the Raspberry Pi and the embedded micro-controller and also explain a little of how they both work. 
 
 Instead of taking power from the V+ power pin this next step will be to use one of the micro-controller pins as the power source. This then means we can control the power to the LED programmatically that will give a number of advantages as we will see. 
 
