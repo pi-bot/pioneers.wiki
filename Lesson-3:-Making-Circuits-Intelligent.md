@@ -52,7 +52,9 @@ Now that you have run the blink program and have verified your the Raspberry Pi'
 
 What do you think will be the easiest way to do this?  Like the learning of most technology it often makes a lot of sense to copy and modify rather than trying to do everything yourself.  This principle is at the core of the open-source software movement and is also the dominant principle used in technological development generally. 
 
-You may have noticed that in the code the pin number assigned to the sketch is number 13 that is a standard number for the embedded leds on arduino compatible boards. In our circuit your LED is connected to Pin 20 (marked beside header) so lets try changing the pin number to that and see what happens. `int led =3`  Once you've made the change save the file as a different name (e.g. myBlink1 ) and re-upload the sketch. 
+You may have noticed that in the code the pin number assigned to the sketch is number 13 that is a standard number for the embedded leds on arduino compatible boards. In our circuit your LED is connected to Pin 20 (marked beside header) so lets try changing the pin number to that and see what happens.**N.B.** The code line that reads `int led =13` should now read `int led =3`. Once you've made the change save the file as a different name (e.g. myBlink1) and re-upload the sketch. 
+
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/compiler.png" style="width: 100%; margin: 0 auto;" >
 
 ```
 /*
