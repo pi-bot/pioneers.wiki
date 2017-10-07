@@ -1,0 +1,68 @@
+## Blinking with the Raspberry Pi
+
+Whist it is very possible to programming in C++ on the Raspberry Pi (along with many other languages) Python is perhaps the most popular language used and promoted in education. Python is also one of the few truly universal programming languages and learning along with C++ is considered perhaps the best foundation you can receive in learning computer science today. In contrast to C++ Python is described as a *higher-level* language meaning that it is closer to human language than machine code and many consider easier to learn and start making use of.  For completeness then lets interact with our sketch from using Python on the Raspberry Pi.
+
+We'll be using IDLE to write and and save our code on the Raspberry PI and please see this https://www.raspberrypi.org/documentation/usage/python/
+guide that serves as a quick primer for this. 
+
+
+```
+import RPi.GPIO as GPIO ## Import GPIO Library
+import time ## Import 'time' library.  Allows us to use 'sleep'
+
+GPIO.setmode(GPIO.BOARD) ## Use BOARD pin numbering
+GPIO.setup(8, GPIO.OUT) ## Setup GPIO pin 8 to OUT
+
+## Define function named Blink()
+def Blink(numTimes, speed):
+    for i in range(0,numTimes): ## Run loop numTimes
+        print "Iteration " + str(i+1) ##Print current loop
+        GPIO.output(8, True) ## Turn on GPIO pin 8
+        time.sleep(speed) ## Wait
+        GPIO.output(8, False) ## Switch off GPIO pin 8
+        time.sleep(speed) ## Wait
+    print "Done" ## When loop is complete, print "Done"
+    GPIO.cleanup()
+
+## Prompt user for input
+iterations = raw_input("Enter the total number of times to blink: ")
+speed = raw_input("Enter the length of each blink in seconds: ")
+
+## Start Blink() function. Convert user input from strings to numeric data types and pass to Blink() as parameters
+Blink(int(iterations),float(speed))
+```
+
+
+
+
+
+
+
+The raspberry Pi has 28 IO pins to control whilst the onboard microcontroller has about 20. This guide will essentially show you how to control both the IP from the Pi And The microcontroller.
+
+Microcontrollers are complete computer systems-on-a-chip designed for measurement, command, and control. In this first step we'll place  an illuminating LED into a circuit and use the microcontroller to control it. 
+### Differences between the micro-controllers and full OS computers
+Before making a circuit though lets look at the basic differences of the Raspberry Pi and arduino based micro-controller.
+
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/boxing-ring.png" width="100%" align="center">
+
+The two computing elements in the PiBot represent two very different kinds of computers. The Raspberry Pi now in its third generation has four processing cores as well as a dedicated GPU (graphics processing unit) and 1 GB of memory. Its capable of being used as a regular desktop computer and feature a full Linux operating system with access to thousands of different software applications for pretty much anything you can think of. The Raspberry Pi system is multi-threaded and flexible running many software languages at several different levels. 
+
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/RPiVsArduino.png" width="100%" align="center">
+
+The embedded micro-controller however is a different kind of system altogether. It is single core and only has 32KB of memory. Despite its smaller capacities its simplicity is its strength and there are many other advantages:
+
+- **Robustness**  Micro-controllers are designed to be both stable and robust they can be extremely reliable as a result. The code you give to the micro can run indefinably for hours, months, years ... 
+- **Low Power**  Micro-controllers are energy efficient and need far less power resources to run than full featured computers. 
+- **Analog Inputs**  Six pins of the micro controller can be used for analog readings. This means it can take discrete readings of voltage instead of the binary digital on or off. This is useful for many sensors that give readings proportional to their voltage. (e.g. temperature sensor) . 
+
+
+
+ 
+
+ <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/RPi_Arduino_Love.png" width="100%" align="center">
+
+ 
+   
+
+
