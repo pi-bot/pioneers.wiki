@@ -9,35 +9,11 @@ The micro-controller on the PiBot board is interfaced with directly from the Ras
 
 circuit is connected then to. TO BE CONTINUED
 
-The one change in this lesson is to control the power of the leds from the on-boards computers IO pins instead of a constant power source. 
-
-## Interacting with Components Programmatically 
-Now that you have run the blink program and have verified your the Raspberry Pi's connection to the micro-controller its time to get your own circuit blinking.  
-
-What do you think will be the easiest way to do this?  Like the learning of most technology it often makes a lot of sense to copy and modify rather than trying to do everything yourself.  This principle is at the core of the open-source software movement and is also the dominant principle used in technological development generally.  
-
+The actual sketch will look something like: 
 ```
 /*
-  Blink
-
-  Turns an LED on for one second, then off for one second, repeatedly.
-
-  Most Arduinos have an on-board LED you can control. On the UNO, MEGA and ZERO
-  it is attached to digital pin 13, on MKR1000 on pin 6. LED_BUILTIN is set to
-  the correct LED pin independent of which board is used.
-  If you want to know what pin the on-board LED is connected to on your Arduino
-  model, check the Technical Specs of your board at:
-  https://www.arduino.cc/en/Main/Products
-
-  modified 8 May 2014
-  by Scott Fitzgerald
-  modified 2 Sep 2016
-  by Arturo Guadalupi
-  modified 8 Sep 2016
-  by Colby Newman
-
+  Blink: Turns an LED on for one second, then off for one second, repeatedly.
   This example code is in the public domain.
-
   http://www.arduino.cc/en/Tutorial/Blink
 */
 
@@ -55,6 +31,25 @@ void loop() {
   delay(1000);                       // wait for a second
 }
 ```
+
+Whilst its worth looking at the code its really not a problem if you don't know what it all means. The full use and understanding of this code will be made in a follow on course **Learning C++ and programming with the PiBot**.
+
+For now we are simply going to send this code to the PiBot micro-controller and verify that everything is working. To this all we have to do is double click the **Upload Sketch** button or select File>Upload Sketch from the dropdown menu.
+
+Now look at the board.  If it's worked then the blue LED in the middle of the PIBot Graphic should be flashing.  If nt then try and upload it again.  (Its common to require a couple of attempts to flash the micro).  
+
+If you have a problem fill out a support ticket. 
+
+Simply open the example and click the **Upload Sketch** button to send the code to the onboard micro-controller. 
+
+The one change in this lesson is to control the power of the leds from the on-boards computers IO pins instead of a constant power source. 
+
+## Interacting with Components Programmatically 
+Now that you have run the blink program and have verified your the Raspberry Pi's connection to the micro-controller its time to get your own circuit blinking.  
+
+What do you think will be the easiest way to do this?  Like the learning of most technology it often makes a lot of sense to copy and modify rather than trying to do everything yourself.  This principle is at the core of the open-source software movement and is also the dominant principle used in technological development generally.  
+
+
 
 
 
