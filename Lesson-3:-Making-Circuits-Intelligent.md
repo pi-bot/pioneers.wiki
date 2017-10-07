@@ -66,8 +66,31 @@ We'll be using IDLE to write and and save our code on the Raspberry PI and pleas
 guide that serves as a quick primer for this. 
 
 
+```
+import RPi.GPIO as GPIO ## Import GPIO Library
+import time ## Import 'time' library.  Allows us to use 'sleep'
 
+GPIO.setmode(GPIO.BOARD) ## Use BOARD pin numbering
+GPIO.setup(8, GPIO.OUT) ## Setup GPIO pin 8 to OUT
 
+## Define function named Blink()
+def Blink(numTimes, speed):
+    for i in range(0,numTimes): ## Run loop numTimes
+        print "Iteration " + str(i+1) ##Print current loop
+        GPIO.output(8, True) ## Turn on GPIO pin 8
+        time.sleep(speed) ## Wait
+        GPIO.output(8, False) ## Switch off GPIO pin 8
+        time.sleep(speed) ## Wait
+    print "Done" ## When loop is complete, print "Done"
+    GPIO.cleanup()
+
+## Prompt user for input
+iterations = raw_input("Enter the total number of times to blink: ")
+speed = raw_input("Enter the length of each blink in seconds: ")
+
+## Start Blink() function. Convert user input from strings to numeric data types and pass to Blink() as parameters
+Blink(int(iterations),float(speed))
+```
 
 
 
