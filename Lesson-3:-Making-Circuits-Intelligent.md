@@ -5,36 +5,43 @@ Instead of taking power from the V+ power pin this next step will be to use one 
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/P1-2.png" width="100%" align="center">
 
 ## Connecting to the micro-controller
-The micro-controller on the PiBot board is interfaced with directly from the Raspberry Pi operating system. The way to access it is to but up the Raspberry Pi and open the Arduino IDE from the desktop.  
+The micro-controller on the PiBot board is interfaced with directly from the Raspberry Pi operating system. The way to access it is to boot-up the Raspberry Pi and open the Arduino IDE from the desktop.  This is found first under the Raspberry Pi Icon (top-left) and then to under the Electronics Icon.(See screenshot below).  
 
-circuit is connected then to. TO BE CONTINUED
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/2.png" width="100%" align="center">
+ 
+From here we can open an existing program from going to **File>Examples>01.Basics>Blink**
 
-The actual sketch will look something like: 
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/3.png" width="100%" align="center">
+
+The Sketch should contain the following code:
+
 ```
 /*
   Blink: Turns an LED on for one second, then off for one second, repeatedly.
+
   This example code is in the public domain.
-  http://www.arduino.cc/en/Tutorial/Blink
 */
+
+int led =13
 
 // the setup function runs once when you press reset or power the board
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
-  pinMode(LED_BUILTIN, OUTPUT);
+  pinMode(led, OUTPUT);
 }
 
 // the loop function runs over and over again forever
 void loop() {
-  digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
   delay(1000);                       // wait for a second
-  digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
   delay(1000);                       // wait for a second
 }
 ```
 
 Whilst its worth looking at the code its really not a problem if you don't know what it all means. The full use and understanding of this code will be made in a follow on course **Learning C++ and programming with the PiBot**.
 
-For now we are simply going to send this code to the PiBot micro-controller and verify that everything is working. To this all we have to do is double click the **Upload Sketch** button or select File>Upload Sketch from the dropdown menu.
+For now we are simply going to send this code to the PiBot micro-controller and verify that everything is working. To this all we have to do is click the **Upload** button (The right arrow icon, second to the right in the IDE menu bar) or select File>Upload from the drop-down menu.
 
 Now look at the board.  If it's worked then the blue LED in the middle of the PIBot Graphic should be flashing.  If nt then try and upload it again.  (Its common to require a couple of attempts to flash the micro).  
 
