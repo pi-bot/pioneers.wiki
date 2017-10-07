@@ -43,37 +43,37 @@ Whilst its worth looking at the code its really not a problem if you don't know 
 
 For now we are simply going to send this code to the PiBot micro-controller and verify that everything is working. To this all we have to do is click the **Upload** button (The right arrow icon, second to the right in the IDE menu bar) or select File>Upload from the drop-down menu.
 
-Now look at the board.  If it's worked then the blue LED in the middle of the PIBot Graphic should be flashing.  If nt then try and upload it again.  (Its common to require a couple of attempts to flash the micro).  
+Now look at the board.  If it's worked then the blue LED in the middle of the PIBot Graphic should be flashing.  If not then try and upload it again.  (Its common to require a couple of attempts to flash the micro).  
 
-If you have a problem fill out a support ticket. 
-
-Simply open the example and click the **Upload Sketch** button to send the code to the onboard micro-controller. 
-
-The one change in this lesson is to control the power of the leds from the on-boards computers IO pins instead of a constant power source. 
-
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/blink1.jpg" width="100%" align="center">
+ 
 ## Interacting with Components Programmatically 
-Now that you have run the blink program and have verified your the Raspberry Pi's connection to the micro-controller its time to get your own circuit blinking.  
+Now that you have run the blink program and have verified your the Raspberry Pi's connection to the micro it's time to get your own circuit blinking.  
 
-What do you think will be the easiest way to do this?  Like the learning of most technology it often makes a lot of sense to copy and modify rather than trying to do everything yourself.  This principle is at the core of the open-source software movement and is also the dominant principle used in technological development generally.  
+What do you think will be the easiest way to do this?  Like the learning of most technology it often makes a lot of sense to copy and modify rather than trying to do everything yourself.  This principle is at the core of the open-source software movement and is also the dominant principle used in technological development generally. 
+
+You may have noticed that in the code the pin number assigned to the sketch is number 13 that is a standard number for the embedded leds on arduino compatible boards. In our circuit your LED is connected to Pin 20 (marked beside header) so lets try changing the pin number to that and see what happens. `int led =3`  Once you've made the change save the file as a different name (e.g. myBlink1 ) and re-upload the sketch. 
 
 ```
 /*
   Blink: Turns an LED on for one second, then off for one second, repeatedly.
+
   This example code is in the public domain.
-  http://www.arduino.cc/en/Tutorial/Blink
 */
+
+int led =13
 
 // the setup function runs once when you press reset or power the board
 void setup() {
-const int redPin = 20;
-  pinMode(redPin, OUTPUT);
+  // initialize digital pin LED_BUILTIN as an output.
+  pinMode(led, OUTPUT);
 }
 
 // the loop function runs over and over again forever
 void loop() {
-  digitalWrite(redPin, HIGH);   // turn the LED on (HIGH is the voltage level)
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
   delay(1000);                       // wait for a second
-  digitalWrite(redPin, LOW);    // turn the LED off by making the voltage LOW
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
   delay(1000);                       // wait for a second
 }
 ```
