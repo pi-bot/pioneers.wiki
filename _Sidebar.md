@@ -4,7 +4,7 @@
 
 [[Lesson-1:-Let-There-Be-Light]]
 
-[[Lesson-2:--Electricity---Oxygen-For-Robots]]
+[[Lesson-2:-Electricity-Oxygen-For-Robots]]
 
 [[Lesson-3:-Making-Circuits-Intelligent]]
 
