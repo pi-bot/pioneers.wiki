@@ -1,6 +1,5 @@
-# Intro
-[[Pioneers-Getting-Started-Guide]]
-# Lessons 
+
+# Exercises 
 
 [[Lesson-1:-Let-There-Be-Light]]
 
