@@ -2,7 +2,7 @@
 [[Pioneers-Getting-Started-Guide]]
 # Lessons 
 
-[Let-There-Be-Light[Lesson-1:-Let-There-Be-Light]]
+[[Lesson-1:-Let-There-Be-Light]]
 
 [[Lesson-2:--Electricity---Oxygen-For-Robots]]
 
