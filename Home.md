@@ -1,8 +1,9 @@
-Welcome to the Pioneers wiki!  This is to be used to help with all the code aspects of the piBot.  Please add and edit pages as you see fit for the help of other Pioneers.
+Welcome to the Pioneers wiki!  This is to be used to help with all the code and aspects of the piBot (as well as design files for lasercutting).  Please add and edit pages as you see fit for the help of other Pioneers.
 
 # Where to Begin?
+The PiBot gives access to lots of software and electronic hardware and opportunities for learning various languages and technologies more generally. The gitHub repo contains everything from bash shell scrips to c++ examples and also code in python. Where to begin is a natural first question and it's answer will depend to some extent on your particular interests and experience. 
 
-The PiBot represents a huge amount of technology and possibility for learning technology and one of the biggest challenges has been finding out the best place to begin.  The simple answer has been found to be **at the beginning** and the new breadboard and use of simple components makes this possible.  
+My current best suggestion is **at the beginning** and with the new breadboard and use of simple components.
 
 By now your robot should be built and your ready to get stuck into finding out what it can do. Before you begin however it will be useful to know the aims and overview of the PiBot guide to electronics. Every Pioneer has as set of simple components and a mini breadboard from which to get started.  This covers the exercises 1-3 in the wiki guide. The rest of the exercises are for Pioneers who want to go further with the Electronics Kit.
 
