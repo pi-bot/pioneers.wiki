@@ -7,5 +7,17 @@ sh -c "echo 'dtoverlay=pwm-2chan,pin=18,func=2,pin2=19,func2=2' >> /boot/config.
 ``` 
 The uses the **Device Tree** overlay protocol to reroute the the Raspberry Pi's native stereo audio signal to the two BCM pins that feed the amplifier (GPIO 18 and 19).
 
+After a reboot it should be possible to now hear audio through the speaker. N.B. there is a physical micro-switch under the jst-sh connector on the right hand side of the board that needs to be switched towards the center to enable audio. (Warning switch is fragile !). 
+
+## Testing and configuring audio
+Giving the command: `alsamixer' in a terminal will open a sound utility where the overall volume can be adjusted. 
+
+Here's a link to find out more about the audio:
+https://www.raspberrypi.org/documentation/usage/audio/
+
+
+
+
+
 
 
