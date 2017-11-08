@@ -1,0 +1,2 @@
+The PiBot has basic audio amplifier and implements a re-route of the Raspberry Pi's native stereo output.  You should note that audio is a pretty raw implementation. Interference is evident as well as the physical limits of the speaker. It is in fact possible to an internal. That said the integration of amplifier and tweeter is useful for many different audio aplications from rot speech to real-time music and playback.  This guide will guide how to get it working initially as well as configure some of its settings. 
+
