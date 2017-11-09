@@ -3,7 +3,6 @@ The PiBot has basic audio amplification and implements a re-route of the Raspber
 ```
 sh -c "echo 'dtparam=audio=on' >> /boot/config.txt"
 sh -c "echo 'dtoverlay=pwm-2chan,pin=18,func=2,pin2=19,func2=2' >> /boot/config.txt"
-
 ``` 
 The uses the **Device Tree** overlay protocol to reroute the the Raspberry Pi's native stereo audio signal to the two BCM pins that feed the amplifier (GPIO 18 and 19).
 
