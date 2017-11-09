@@ -1,5 +1,20 @@
 The PiBot has basic audio amplification and implements a re-route of the Raspberry Pi's native stereo output.  You should note that audio is a pretty raw implementation. Interference is evident as well as the physical limits of the speaker. It is in fact possible to an internal. That said the integration of amplifier and tweeter is useful for many different audio applications from rot speech to real-time music and playback.  This guide will guide how to get it working initially as well as configure some of its settings.
 
+First thing to make sure that audio is coming out of the analogue min-jack port of the Raspberry Pi.  By default I have found that the audio is configured to be directed to through the HDMI cable.  
+
+To redirect to analogue output use the following command:
+```
+amixer cset numid=3 2
+```
+See [here](https://www.raspberrypi.org/documentation/configuration/audio-config.md) for a full explanation for configuring the audio outputs. 
+
+To confirm the audio is output to the mini-jack I plugged in some headphones and turned the volume up.  Then I ran the test:
+
+```
+speaker-test -t wav
+```
+
+The next step is to re-assign the GPIO pins to direct audio to the onboard amplifier by: 
 ```
 sudo sh -c "echo 'dtoverlay=pwm-2chan,pin=18,func=2,pin2=19,func2=2' >> /boot/config.txt"
 ``` 
