@@ -4,12 +4,11 @@ First thing to make sure that audio is coming out of the analogue min-jack port 
 
 To redirect to analogue output use the following command:
 ```
-amixer cset numid=3 2
+sudo amixer cset numid=3 2
 ```
 See [here](https://www.raspberrypi.org/documentation/configuration/audio-config.md) for a full explanation for configuring the audio outputs. 
 
 To confirm the audio is output to the mini-jack I plugged in some headphones and turned the volume up.  Then I ran the test:
-
 ```
 speaker-test -t wav
 ```
