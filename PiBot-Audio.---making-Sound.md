@@ -8,11 +8,19 @@ The uses the **Device Tree** overlay protocol to reroute the the Raspberry Pi's 
 After a reboot it should be possible to now hear audio through the speaker. N.B. there is a physical micro-switch under the jst-sh connector on the right hand side of the board that needs to be switched towards the center to enable audio. (Warning switch is fragile !). 
 
 ## Testing and configuring audio
+Audio can now be tested with `speaker-test -t wav`.
+
 Giving the command: `alsamixer' in a terminal will open a sound utility where the overall volume can be adjusted. 
 
 Here's a link to find out more about the audio:
 https://www.raspberrypi.org/documentation/usage/audio/
 
+##Robot speach
+Espeak is currently the easiest way to get robot speech working.  `sudo apt-get install espeak' 
+
+Speech can then be made from a command line using : `Espeak "hello I am a PiBot" ' 
+
+It works however some warning errors are thrown.  This can be corrected (WIP)
 
 
 
