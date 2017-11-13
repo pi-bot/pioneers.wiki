@@ -57,7 +57,10 @@ Google Assistant and Alexa systems from amazon can be implemented on the robot t
 
 -  [Google SDK](https://developers.google.com/assistant/sdk/develop/python/)
 -  [Alexa guide here] (https://lifehacker.com/the-simplest-way-to-build-a-raspberry-pi-powered-amazon-1794218212)
-
+- https://oscarliang.com/raspberry-pi-voice-recognition-works-like-siri/
+- https://github.com/cmusphinx/pocketsphinx-python
+- https://www.raspberrypi.org/forums/viewtopic.php?t=166883
+- https://github.com/watson-developer-cloud/raspberry-pi-speech-to-text
 Be great if any pioneers wanted to tackle any of the above!
 
 
