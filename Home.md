@@ -5,7 +5,11 @@ The PiBot gives access to lots of software and electronic hardware and opportuni
 
 My current best suggestion is **at the beginning** and with the new breadboard and use of simple components.
 
-By now your robot should be built and your ready to get stuck into finding out what it can do. Before you begin however it will be useful to know the aims and overview of the PiBot guide to electronics. Every Pioneer has as set of simple components and a mini breadboard from which to get started.  This covers the exercises 1-3 in the wiki guide. The rest of the exercises are for Pioneers who want to go further with the Electronics Kit.
+By now your robot should be built and I hope you're ready to get stuck into finding out what it can do. Before you begin however it will be useful to know the aims and overview of using the PiBot to learn and have fun. 
+
+The **Learning** element is given by providing a series of practical exercises in which you'll learn more and more about using and controlling your robot.  Every Pioneer has as set of simple components and a mini breadboard from which to get started.  This covers the exercises 1-3 in the wiki guide. The rest of the exercises are for Pioneers who want to go further with the Electronics Kit.
+
+The **have fun** element is being given some more thought and I hope Pioneers can also share fun and interesting things to do with their PiBot. I will focus more in this area once the core exercises and learning content is complete. 
 
 ### Course Approach
 The PiBot breadboard and simple components will be used to **learn-by-doing** in order to gain *robot powers* strong  enough to take over the world (or a least your living room). 
