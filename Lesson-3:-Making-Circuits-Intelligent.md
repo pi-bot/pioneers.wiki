@@ -54,7 +54,6 @@ What do you think will be the easiest way to do this?  Like the learning of most
 
 You may have noticed that in the code the pin number assigned to the sketch is number 13 that is a standard number for the embedded leds on arduino compatible boards. In our circuit your LED is connected to Pin 20 (marked beside header) so lets try changing the pin number to that and see what happens.**N.B.** The code line that reads `int led =13` should now read `int led =3`. Once you've made the change save the file as a different name (e.g. myBlink1) and re-upload the sketch. 
 
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/compiler.png" style="width: 100%; margin: 0 auto;" >
 
 Whilst we're on the subject of uploading now would be a good time to explain differences in the types of code that we'll be using with the PiBot. The code used earlier is a form of the **C++** language that is an universal language used everywhere from the source code for the Chrome Browser to mission critical military software. It is characteristically high performant and described as 'low level' in that it remains closer to the raw machine code used by computer processors. Unlike **Python** and many higher level languages it is required to be **compiled** before it can be used. This means that it is essentially translated into something called **assembly language** code before being executed. This is what happens when you upload a sketch in the Arduino IDE just the same as shown in the diagram.
 
