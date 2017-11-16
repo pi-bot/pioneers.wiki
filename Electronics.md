@@ -73,7 +73,7 @@ These are probably the most prevalent types and both are used as exemplar transi
 The supplied code examples are taken from the [sparkfun transistor guide](https://learn.sparkfun.com/tutorials/transistors) that present a good overview.  The following video also does a good job of explaining the BJT transistor clearly: 
 [![Link to transistor video](https://img.youtube.com/vi/sRVvUkK0U80/0.jpg)](https://www.youtube.com/watch?v=sRVvUkK0U80)
 
-Understanding transistors fully is about as demanding as it get with practical electronics and it is a challenge for anyone to get their head around all its details! Personally I found that it's vital to understand how they work at the level of moving electrons before gaining a good understanding of their logic. This video does a good job of explaining how they work graphically: 
+Understanding transistors fully is about as demanding as it get with practical electronics and it is a challenge for anyone to get their head around all their details. Personally I found that it's vital to understand how they work at the level of moving electrons before gaining a good understanding of their logic. This video does a good job of explaining how they work graphically: 
 [![Link to transistor video](https://img.youtube.com/vi/7ukDKVHnac4/0.jpg)](https://www.youtube.com/watch?v=7ukDKVHnac4)
 
 ### Other useful links
