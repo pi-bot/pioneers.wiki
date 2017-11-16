@@ -68,7 +68,7 @@ A transistor is a semiconductor device used to amplify or switch electronic sign
 [![Link to transistor video](https://img.youtube.com/vi/sRVvUkK0U80/0.jpg)](https://www.youtube.com/watch?v=sRVvUkK0U80)
 
 
-##baz
+## baz
 
 This is a test
 
