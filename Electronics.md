@@ -70,10 +70,11 @@ In the kit there are two types of both **NPN** and **PNP** transistors :
  
 These are probably the most prevalent types and both are used as exemplar transistors for learning.  There are some differences (like the 2N222 being able to delivery more current) however they can be considered similar for typical applications.
 
-The supplied code examples are taken from the [sparkfun transistor guide](https://learn.sparkfun.com/tutorials/transistors) that present a good overview.  
-
-Understanding transistors fully is about as demanding as it get with practical electronics and it is a challenge to get your head round it! I found that its vital to understand how they work at the level of moving electrons and I'd recommend taking the time to study that. The following video does a good job of explaining how they work graphically: 
+The supplied code examples are taken from the [sparkfun transistor guide](https://learn.sparkfun.com/tutorials/transistors) that present a good overview.  The following video also does a good job of explaining the BJT transistor clearly: 
 [![Link to transistor video](https://img.youtube.com/vi/sRVvUkK0U80/0.jpg)](https://www.youtube.com/watch?v=sRVvUkK0U80)
+
+Understanding transistors fully is about as demanding as it get with practical electronics and it is a challenge for anyone to get their head around all its details! Personally I found that it's vital to understand how they work at the level of moving electrons before gaining a good understanding of their logic. This video does a good job of explaining how they work graphically: 
+[![Link to transistor video](https://img.youtube.com/vi/7ukDKVHnac4/0.jpg)](https://www.youtube.com/watch?v=7ukDKVHnac4)
 
 ### Other useful links
 [Dave from EEV blog explains how transistors work at the silicon chip level.](https://www.youtube.com/watch?v=qUeK7pHe0rI)
