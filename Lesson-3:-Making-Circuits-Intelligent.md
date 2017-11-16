@@ -56,7 +56,9 @@ You may have noticed that in the code the pin number assigned to the sketch is n
 
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/compiler.png" style="width: 100%; margin: 0 auto;" >
 
-Whilst we're on the subject of uploading now would be a good time to explain differences in the types of code that we'll be using with the PiBot. The code used earlier is a form of the **C++** language that is an universal language used everywhere from the source code for the Chrome Browser to mission critical military software. It is characteristically high performant and described as 'low level' in that it remains closer to the raw machine code used by computer processors. Unlike **Python** and many higher level languages its required to be **compiled** before it can be used. This means that it is essentially translated into something called **assembly language** code before being executed. This is then what happens when you upload a sketch in the Arduino IDE the same as shown in the diagram.
+Whilst we're on the subject of uploading now would be a good time to explain differences in the types of code that we'll be using with the PiBot. The code used earlier is a form of the **C++** language that is an universal language used everywhere from the source code for the Chrome Browser to mission critical military software. It is characteristically high performant and described as 'low level' in that it remains closer to the raw machine code used by computer processors. Unlike **Python** and many higher level languages it is required to be **compiled** before it can be used. This means that it is essentially translated into something called **assembly language** code before being executed. This is what happens when you upload a sketch in the Arduino IDE just the same as shown in the diagram.
+
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/compiler.png" style="width: 100%; margin: 0 auto;" >
 
 
 
