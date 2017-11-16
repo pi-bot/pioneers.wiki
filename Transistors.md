@@ -7,7 +7,9 @@ The single transistor also remains useful in its own right and is commonly used 
 > A transistor is a semiconductor device used to amplify or switch electronic signals and electrical power. It is composed of semiconductor material usually with at least three terminals for connection to an external circuit. A voltage or current applied to one pair of the transistor's terminals controls the current through another pair of terminals. Because the controlled (output) power can be higher than the controlling (input) power, a transistor can amplify a signal. Today, some transistors are packaged individually, but many more are found embedded in integrated circuits.
 
 The supplied code examples are taken from the [sparkfun transistor guide](https://learn.sparkfun.com/tutorials/transistors) that present a good overview.  The following video also does a good job of explaining the BJT transistor clearly: 
+
 [![Link to transistor video](https://img.youtube.com/vi/sRVvUkK0U80/0.jpg)](https://www.youtube.com/watch?v=sRVvUkK0U80)
+
 
 In the kit there are two types of both **NPN** and **PNP** transistors :
 - **2N2222 (NPN type)**  a common NPN bipolar junction transistor (BJT) used for general purpose low-power amplifying or switching applications.
@@ -21,11 +23,6 @@ Understanding transistors fully is about as demanding as it get with practical e
 [![Link to transistor video](https://img.youtube.com/vi/7ukDKVHnac4/0.jpg)](https://www.youtube.com/watch?v=7ukDKVHnac4)
 
 ### Other useful links
-[Dave from EEV blog explains how transistors work at the silicon chip level.](https://www.youtube.com/watch?v=qUeK7pHe0rI)
-[A great explanation of a circuit that brings a great deal of electronics theory and several components together ](https://electronics.stackexchange.com/questions/95140/purpose-of-the-diode-and-capacitor-in-this-motor-circuit)
+- [Dave from EEV blog explains how transistors work at the silicon chip level.](https://www.youtube.com/watch?v=qUeK7pHe0rI)
+- [A great explanation of a circuit that brings a great deal of electronics theory and several components together ](https://electronics.stackexchange.com/questions/95140/purpose-of-the-diode-and-capacitor-in-this-motor-circuit)
 
-
-
-# references
-
-**1** Reference texts have been sourced from [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
