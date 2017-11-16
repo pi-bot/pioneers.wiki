@@ -12,16 +12,21 @@ There are many times of capacitors of various shapes and sizes.  The one supplie
 
 
 ### Diodes
+Diodes are an important building block used in electronics and also have practical uses as individual components. As they are relatively simple it's good to know and understand how they work first before trying to understand the more complicated transistor components. A basic introduction can be given as:
+
+> A diode is a two-terminal electronic component that conducts current primarily in one direction (asymmetric conductance); it has low (ideally zero) resistance in one direction, and high (ideally infinite) resistance in the other. A semiconductor diode, the most common type today, is a crystalline piece of semiconductor material with a p–n junction connected to two electrical terminals. Semiconductor diodes were the first semiconductor electronic devices.[1](.##baz) 
+
+[baz](./Foo-Bar#baz) correctly links to https://github.com/user/repo/wiki/Foo-Bar#baz
 
 
-https://www.youtube.com/watch?v=JNi6WY7WKAI
-
-
+ 
 ####Logic Gates
 
-Forget transistors! Simple digital logic gates, like the AND or the OR, can be built out of diodes.
+Simple digital logic gates, like the AND or the OR, can be built out of diodes.
 
 For example, a diode two-input OR gate can be constructed out of two diodes with shared cathode nodes. The output of the logic circuit is also located at that node. Whenever either input (or both) is a logic 1 (high/5V) the output becomes a logic 1 as well. When both inputs are a logic 0 (low/0V), the output is pulled low through the resistor.
+
+
 
 ## Diode 2-input OR gate schematic
 
@@ -32,6 +37,10 @@ An AND gate is constructed in a similar manner. The anodes of both diodes are co
 For both logic gates, more inputs can be added by adding just a single diode.
 
 (https://learn.sparkfun.com/tutorials/diodes)
+
+
+[![Link to diode video](https://img.youtube.com/vi/JNi6WY7WKAI/0.jpg)](https://www.youtube.com/watch?v=JNi6WY7WKAI)
+
 
 ## Potentiometer
 
@@ -61,5 +70,7 @@ A transistor is a semiconductor device used to amplify or switch electronic sign
 [![Link to transistor video](https://img.youtube.com/vi/sRVvUkK0U80/0.jpg)](https://www.youtube.com/watch?v=sRVvUkK0U80)
 
 
-[![Link to diode video](https://img.youtube.com/vi/JNi6WY7WKAI/0.jpg)](https://www.youtube.com/watch?v=JNi6WY7WKAI)
+##baz
+
+This is a test
 
