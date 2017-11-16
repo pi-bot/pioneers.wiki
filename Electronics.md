@@ -13,6 +13,10 @@ There are many times of capacitors of various shapes and sizes.  The one supplie
 
 ### Diodes
 
+
+https://www.youtube.com/watch?v=JNi6WY7WKAI
+
+
 ####Logic Gates
 
 Forget transistors! Simple digital logic gates, like the AND or the OR, can be built out of diodes.
@@ -45,4 +49,17 @@ PiezoBuzzer.ino
 Also uses the tone constants defined in pitches.h.
 
 
+### Transistors 
+
+Transistors are rightly referred to as one of most significant inventions of the last century with their development enabling the explosive growth of computing and many other electronic technologies. Before transistors electronic amplification was made by valve components that were large, expensive to make, and relatively efficient. With the transistor electronic amplification and switching has become low-cost and miniaturized and they now represent the fundamental building block of modern electronics. (The latest iphone for example has over four billion transistors!)
+
+The single transistor also remains useful in its own right and is commonly used for many applications of electrical amplification.  We will look at couple of examples in driving a high current LED as well as as DC motor. 
+
+A transistor is a semiconductor device used to amplify or switch electronic signals and electrical power. It is composed of semiconductor material usually with at least three terminals for connection to an external circuit. A voltage or current applied to one pair of the transistor's terminals controls the current through another pair of terminals. Because the controlled (output) power can be higher than the controlling (input) power, a transistor can amplify a signal. Today, some transistors are packaged individually, but many more are found embedded in integrated circuits.
+
+
+[![Link to transistor video](https://img.youtube.com/vi/sRVvUkK0U80/0.jpg)](https://www.youtube.com/watch?v=sRVvUkK0U80)
+
+
+[![Link to diode video](https://img.youtube.com/vi/JNi6WY7WKAI/0.jpg)](https://www.youtube.com/watch?v=JNi6WY7WKAI)
 
