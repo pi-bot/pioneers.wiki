@@ -1,13 +1,5 @@
 
-## Capacitors 
-The capacitor is perhaps the second most fundamental and common component used in electronics (second only to the resistor).  If you look at any exposed printed circuit board, for instance the Raspberry Pi, it is likely that you will see capacitors of various sizes peppered all over it.  Essentially the capacitor stores electrical charge and is therefore used to regulate and filter the flow of current as well as voltage levels.  I'll leave other sources to go into the physics and applications in greater detail. The example script shows the charge carrying capacity in its use with a single led.  
 
-There are many times of capacitors of various shapes and sizes.  The one supplied is know as an **electrolytic** capacitor and has a value of 22 uF (Micro Farads).
-
-
-(https://en.wikipedia.org/wiki/Capacitor) 
-
-(https://learn.sparkfun.com/tutorials/capacitors)
 
 
 ### Diodes
