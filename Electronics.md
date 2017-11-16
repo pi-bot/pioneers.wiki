@@ -14,9 +14,7 @@ There are many times of capacitors of various shapes and sizes.  The one supplie
 ### Diodes
 Diodes are an important building block used in electronics and also have practical uses as individual components. As they are relatively simple it's good to know and understand how they work first before trying to understand the more complicated transistor components. A basic introduction can be given as:
 
-> A diode is a two-terminal electronic component that conducts current primarily in one direction (asymmetric conductance); it has low (ideally zero) resistance in one direction, and high (ideally infinite) resistance in the other. A semiconductor diode, the most common type today, is a crystalline piece of semiconductor material with a p–n junction connected to two electrical terminals. Semiconductor diodes were the first semiconductor electronic devices.[1](.##baz) 
-
-[baz](./Foo-Bar#baz) correctly links to https://github.com/user/repo/wiki/Foo-Bar#baz
+> A diode is a two-terminal electronic component that conducts current primarily in one direction (asymmetric conductance); it has low (ideally zero) resistance in one direction, and high (ideally infinite) resistance in the other. A semiconductor diode, the most common type today, is a crystalline piece of semiconductor material with a p–n junction connected to two electrical terminals. Semiconductor diodes were the first semiconductor electronic devices.[1](Electronics##baz) 
 
 
  
