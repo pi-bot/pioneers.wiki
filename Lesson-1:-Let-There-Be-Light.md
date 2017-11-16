@@ -28,7 +28,7 @@ Before you add power and test the circuit please make sure that your LED is conn
 The board can be powered either from: 
 1. Its battery. Battery needs to be connected and charged and the switch moved to the right. 
 2. Power through its onboard connector (5V supply to the mini- usb connector) 
-3. Power through the Raspberry Pi
+3. Power through the Raspberry Pi (possible but NOT recommended)
 
 The best option for these exercises is to power from its on-board connector. 
 
