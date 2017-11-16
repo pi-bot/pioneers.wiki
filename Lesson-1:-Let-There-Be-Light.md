@@ -5,7 +5,7 @@ Place the breadboard in the center of the PiBot board then begin this exercise b
 ### How does a breadboard work?
 A breadboard allows you to make electronic circuits without soldering or making any permanent connections. It is ideal for making prototypes and testing designs. Underneath the cover of the breadboard are a number of metal strips that the pins of devices slot into.
 
-[[https://github.com/pi-bot/pioneers/blob/master/imgs/breadboard1.jpg|alt=breadboard-construction-1]]
+[[https://github.com/pi-bot/pioneers/blob/master/imgs/breadboard-1.gif|alt=breadboard-construction-1]]
 
 Notice that the conductive strips of the breadboard repeat in vertical columns and that there is also an electrical break between the top of the breadboard and the bottom.  Each point of the breadboard can be addressed with the top rows being assigned the letter 'A' and rows descending through the alphabet all the way through to the last row represented by  'J'.  The columns are addressed from '1' on the far left all the way to '17'on the far right.  Our first circuit  then has the following 
 
