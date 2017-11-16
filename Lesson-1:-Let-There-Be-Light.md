@@ -7,6 +7,7 @@ A breadboard allows you to make electronic circuits without soldering or making 
 
 [[https://github.com/pi-bot/pioneers/blob/master/imgs/breadBoard-1.gif| width=100 alt=breadboard-construction-1]]
 
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/breadBoard-1.gif" width="100%">
 Notice that the conductive strips of the breadboard repeat in vertical columns and that there is also an electrical break between the top of the breadboard and the bottom.  Each point of the breadboard can be addressed with the top rows being assigned the letter 'A' and rows descending through the alphabet all the way through to the last row represented by  'J'.  The columns are addressed from '1' on the far left all the way to '17'on the far right.  Our first circuit  then has the following 
 
 ## Step 2: Complete Connections 
