@@ -70,14 +70,15 @@ In the kit there are two types of both **NPN** and **PNP** transistors :
  
 These are probably the most prevalent types and both are used as exemplar transistors for learning.  There are some differences (like the 2N222 being able to delivery more current) however they can be considered similar for typical applications.
 
-(https://www.youtube.com/watch?v=qUeK7pHe0rI)
-Dave from EEV blog explains how transistors work at the silicon chip level.
+The supplied code examples are taken from the [sparkfun transistor guide](https://learn.sparkfun.com/tutorials/transistors) that present a good overview.  
 
-(https://electronics.stackexchange.com/questions/95140/purpose-of-the-diode-and-capacitor-in-this-motor-circuit)
-
-Explanation in the diode, capacitor, and transistor in the switching control of a motor.  
-
+Understanding transistors fully is about as demanding as it get with practical electronics and it is a challenge to get your head round it! I found that its vital to understand how they work at the level of moving electrons and I'd recommend taking the time to study that. The following video does a good job of explaining how they work graphically: 
 [![Link to transistor video](https://img.youtube.com/vi/sRVvUkK0U80/0.jpg)](https://www.youtube.com/watch?v=sRVvUkK0U80)
+
+### Other useful links
+[Dave from EEV blog explains how transistors work at the silicon chip level.](https://www.youtube.com/watch?v=qUeK7pHe0rI)
+[A great explanation of a circuit that brings a great deal of electronics theory and several components together ](https://electronics.stackexchange.com/questions/95140/purpose-of-the-diode-and-capacitor-in-this-motor-circuit)
+
 
 
 # references
