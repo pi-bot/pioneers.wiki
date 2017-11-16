@@ -3,7 +3,7 @@ Place the breadboard in the center of the PiBot board then begin this exercise b
 [[https://github.com/pi-bot/pioneers/blob/master/imgs/Pioneer0_bb.png|alt=piBot-step-0]]
 
 ### How does a breadboard work?
-A breadboard allows you to make electronic circuits with out soldering or making any permanent connections. It is ideal for making prototypes and testing designs. Underneath the cover of the breadboard are a number of metal strips that the pins of devices slot into.
+A breadboard allows you to make electronic circuits without soldering or making any permanent connections. It is ideal for making prototypes and testing designs. Underneath the cover of the breadboard are a number of metal strips that the pins of devices slot into.
 
 [[https://github.com/pi-bot/pioneers/blob/master/imgs/breadboard1.jpg|alt=breadboard-construction-1]]
 
