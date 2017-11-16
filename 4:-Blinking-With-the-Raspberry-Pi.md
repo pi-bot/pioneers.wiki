@@ -1,6 +1,6 @@
 ## Blinking with the Raspberry Pi
 
-Whist it is very possible to programming in C++ on the Raspberry Pi (along with many other languages) Python is perhaps the most popular language used and promoted in education. Python is also one of the few truly universal programming languages and learning along with C++ is considered perhaps the best foundation you can receive in learning computer science today. In contrast to C++ Python is described as a *higher-level* language meaning that it is closer to human language than machine code and many consider easier to learn and start making use of.  For completeness then lets interact with our sketch from using Python on the Raspberry Pi.
+Whist it is very possible to program in C++ on the Raspberry Pi (along with many other languages) Python is perhaps the most popular language used and promoted in education. Python is also one of the few truly universal programming languages, and learning along with C++, is considered perhaps the best foundation you can receive in learning computer science today. In contrast to C++ Python is described as a *higher-level* language meaning that it is closer to human language than machine code and many consider easier to learn and start making use of.  Let's now interact with our circuit by using Python on the Raspberry Pi.
 
 We'll be using IDLE to write and and save our code on the Raspberry PI and please see this https://www.raspberrypi.org/documentation/usage/python/
 guide that serves as a quick primer for this. 
