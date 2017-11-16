@@ -1,3 +1,34 @@
+
+## Capacitors 
+The capacitor is perhaps the second most fundamental and common component used in electronics (second only to the resistor).  If you look at any exposed printed circuit board, for instance the Raspberry Pi, it is likely that you will see capacitors of various sizes peppered all over it.  Essentially the capacitor stores electrical charge and is therefore used to regulate and filter the flow of current as well as voltage levels.  I'll leave other sources to go into the physics and applications in greater detail. The example script shows the charge carrying capacity in its use with a single led.  
+
+There are many times of capacitors of various shapes and sizes.  The one supplied is know as an **electrolytic** capacitor and has a value of 22 uF (Micro Farads).
+
+
+(https://en.wikipedia.org/wiki/Capacitor) 
+
+(https://learn.sparkfun.com/tutorials/capacitors)
+
+
+
+### Diodes
+
+####Logic Gates
+
+Forget transistors! Simple digital logic gates, like the AND or the OR, can be built out of diodes.
+
+For example, a diode two-input OR gate can be constructed out of two diodes with shared cathode nodes. The output of the logic circuit is also located at that node. Whenever either input (or both) is a logic 1 (high/5V) the output becomes a logic 1 as well. When both inputs are a logic 0 (low/0V), the output is pulled low through the resistor.
+
+## Diode 2-input OR gate schematic
+
+An AND gate is constructed in a similar manner. The anodes of both diodes are connected together, which is where the output of the circuit is located. Both inputs must be logic 1 forcing current to run towards the output pin and pull it high also. If either of the inputs are low, current from the 5V supply runs through the diode.
+
+## Diode 2-input AND gate schematic
+
+For both logic gates, more inputs can be added by adding just a single diode.
+
+(https://learn.sparkfun.com/tutorials/diodes)
+
 ## Potentiometer
 
 A potentiometer is a useful input device that gives an variable analogue reading.  The classic use-case you can think of as as an audio mixing desk.  All the knobs that adjust the various levels can be thought of as potentiometers. In the associated code example the included hardware is used to vary the the brightness of an led (**Potentiometer.ino**) as well as the tone of the Piezo Buzzer (**Potentiometer2.ino**) . 
