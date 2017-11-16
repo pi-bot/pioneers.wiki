@@ -12,4 +12,4 @@ Further info see (https://learn.sparkfun.com/tutorials/capacitors)
 
 # references
 
-**1** Reference texts have been sourced from [Wikipedia]((https://en.wikipedia.org/wiki/Capacitor)
+**1** Reference texts have been sourced from [Wikipedia](https://en.wikipedia.org/wiki/Capacitor)
