@@ -2,6 +2,10 @@
 
 Whist it is very possible to program in C++ on the Raspberry Pi (along with many other languages) Python is perhaps the most popular language used and promoted in education. Python is also one of the few truly universal programming languages, and learning along with C++, is considered perhaps the best foundation you can receive in learning computer science today. In contrast to C++ Python is described as a *higher-level* language meaning that it is closer to human language than machine code and many consider easier to learn and start making use of.  Let's now interact with our circuit by using Python on the Raspberry Pi.
 
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/step3.jpg" width="100%" align="center">
+
+You can see that the only difference here is that the input signal is now coming from the red Raspberry Pi output labelled number **8**.
+ 
 We'll be using IDLE to write and and save our code on the Raspberry PI and please see this https://www.raspberrypi.org/documentation/usage/python/
 guide that serves as a quick primer for this. 
 
@@ -34,11 +38,11 @@ Blink(int(iterations),float(speed))
 
 
 
+The raspberry Pi has 28 IO pins to control whilst the on-board micro-controller has about 20. 
 
+Now that you have used both systems to operate an LED its worth looking at the key differences and advantages of each system.
 
-
-
-The raspberry Pi has 28 IO pins to control whilst the onboard microcontroller has about 20. This guide will essentially show you how to control both the IP from the Pi And The microcontroller.
+### Micro-Controllers Vs General Purpose Computing Systems
 
 Microcontrollers are complete computer systems-on-a-chip designed for measurement, command, and control. In this first step we'll place  an illuminating LED into a circuit and use the microcontroller to control it. 
 ### Differences between the micro-controllers and full OS computers
