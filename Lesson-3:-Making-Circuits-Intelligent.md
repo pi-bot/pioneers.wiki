@@ -43,7 +43,7 @@ Whilst its worth looking at the code its really not a problem if you don't know 
 
 For now we are simply going to send this code to the PiBot micro-controller and verify that everything is working. To this all we have to do is click the **Upload** button (The right arrow icon, second to the right in the IDE menu bar) or select File>Upload from the drop-down menu.
 
-Now look at the board.  If it's worked then the blue LED in the middle of the PIBot Graphic should be flashing.  If not then try and upload it again.  (Its common to require a couple of attempts to flash the micro).  
+Now look at the board.  If it's worked then the blue LED in the middle of the PIBot Graphic should be flashing.  If not then try and upload it again.  (Its common to require a couple of attempts to flash the micro (if it still doesn't work please troubleshoot in the forum)).  
 
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/blink1.jpg" width="100%" align="center">
  
