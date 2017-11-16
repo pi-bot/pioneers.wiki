@@ -6,7 +6,7 @@ Whist it is very possible to program in C++ on the Raspberry Pi (along with many
 
 You can see that the only difference here is that the input signal is now coming from the red Raspberry Pi output labelled number **8**.
  
-We'll be using IDLE to write and and save our code on the Raspberry PI and please see this https://www.raspberrypi.org/documentation/usage/python/
+We'll be using IDLE to write and save our code on the Raspberry PI and please see this https://www.raspberrypi.org/documentation/usage/python/
 guide that serves as a quick primer for this. 
 
 
