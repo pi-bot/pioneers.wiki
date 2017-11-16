@@ -1,0 +1,3 @@
+Integrated Circuits or *ICs* as they are commonly known are discrete active components.  As their name suggests they integrate a electrical circuit that remains hidden from view and vary widely from sophisticated and complex IC's with hundreds of inputs and outputs to simple single function circuits. Micro-controllers themselves are good examples of IC's and many other kinds of IC's can be seen on the PiBot board. These include an h-bridge motor driver, an audio amplifier, a darlington array amplifier and a voltage regulator.   
+
+The simple IC included in the Electronics Kit is a temperature measurement IC that has just three legs. It uses 
