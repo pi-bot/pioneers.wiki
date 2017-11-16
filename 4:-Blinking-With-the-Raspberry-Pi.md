@@ -58,7 +58,9 @@ The embedded micro-controller however is a different kind of system altogether. 
 - **Low Power**  Micro-controllers are energy efficient and need far less power resources to run than full featured computers. 
 - **Analog Inputs**  Six pins of the micro controller can be used for analog readings. This means it can take discrete readings of voltage instead of the binary digital on or off. This is useful for many sensors that give readings proportional to their voltage. (e.g. temperature sensor) . 
 
-For robotic applications micro-controllers have always played an important role and for obvious reasons. At this time however more robot like systems are becoming viable replacements for multi-purpose systems and this trend is likely to make the combination or systems more and more normal.  Advances in voice and face recognition for example are making natural forms of communication work for general computing applications.  Mobile phones are also moving in this direction and its now standard for them to have dedicated micro-controllers inside to take care of specific sensor/actuator controls.  
+For robotic applications micro-controllers have always played an important role and for obvious reasons. At this time however more robot like systems are becoming viable replacements for multi-purpose systems and this trend is likely to make the combination or systems more and more normal.  Advances in voice and face recognition for example are making natural forms of communication work for general computing applications.  Mobile phones are also moving in this direction and its now standard for them to have dedicated micro-controllers inside to take care of specific sensor/actuator controls. 
+
+Having both systems in the PiBot makes it possible to learn both these main areas of IT and computing as well as take advantage of them in many kinds of applications. The rest of the guide will now complete a command of the code and technology for the rest of the PiBot's Hardware. 
   
  <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/RPi_Arduino_Love.png" width="100%" align="center">
 
