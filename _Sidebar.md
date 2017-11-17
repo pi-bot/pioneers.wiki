@@ -32,8 +32,8 @@
 
 # Other
 
-[[PiBot-Audio.---making-Sound]]
+[[PiBot Audio.   making Sound]]
 
-[[PiBot-Pin-Mapping-&-Pin-Assignment]]
+[[PiBot Pin Mapping & Pin Assignment]]
 
 [[Troubleshooting]]
