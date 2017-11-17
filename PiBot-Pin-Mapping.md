@@ -48,6 +48,19 @@ The following Pin Mapping Tables will let you know the following:
 
 Please copy/paste or print this table for use as a reference when assigning pins in your code. 
 
+### Analogue Pins and Arduino Pin Assignments
+
+There are eight pins that can be used for **analogue** inputs and outputs. This can be very useful and is not available on the Raspberry Pi alone.  This makes it possible to read and write discrete analogue values (from 0 to 3.3v in increments of 3.3v/255) as well as digital values. Here are a few notes on the use of these pins: 
+
+- digitalRead() works on all pins. It will just round the analog value received and present it to you. If analogRead(A0) is greater than or equal to 512, digitalRead(A0) will be 1, else 0.
+- digitalWrite() works on all pins, with allowed parameter 0 or 1. digitalWrite(A0,0) is the same as analogWrite(A0,0), and digitalWrite(A0,1) is the same as analogWrite(A0,255)
+- analogRead() works only on analog pins. It can take any value between 0 and 1023.
+- analogWrite() works on all analog pins and all digital PWM pins. You can supply it any value between 0 and 255.
+
+The analog pins let you read/write analog values - basically, instead of giving out a voltage of 0 or 3.3v (as with digital), they can give a range of voltages between 0 and 3.3v (both as input and output). Note that the voltage during analog output is only the observed voltage with a multimeter. In reality, the analog pins send pulses of 0V and 5V signals to get an output that "looks" analog (this is PWM).
+
+Regarding the number of pins: keep in mind that the PWM pins can be used for analog output. If you run out of pins, you can use multiplexing to make more. It is not necessary to get another Arduino.
+
 ## Raspberry Pi Pin Mappings 
 
 |  **Sys. Addr.** | **Where to Find?** | **Intended Use** | **Special  Function** |
