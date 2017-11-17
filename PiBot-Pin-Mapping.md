@@ -36,8 +36,8 @@ The following Pin Mapping Tables will let you know the following:
 |  15,A1 | H5-3, Neopixel | Driviing onboard Neopixels + Gen IO | Analog |
 |  16, A2 | H5-2, Button | onboard Button + Gen IO | Analog |
 |  17, A3 | U 2  | Send pin for ultrasound  + Gen IO | Analog |
-|  18, A4 | H2-5, (SDA0) | Gen IO + I2C interface | SDA0, Analog |
-|  19, A5 | H2-6, (SCL0) | Gen IO + I2C interface | SCL0, Analog |
+|  18, A4 | H3-5, (SDA0) | Gen IO + I2C interface | SDA0, Analog |
+|  19, A5 | H3-6, (SCL0) | Gen IO + I2C interface | SCL0, Analog |
 |  - | RST-Button + Pi Pin 7 | MCU Reset Pin (Controlled by button or Pi) | Reset Pin |
 |  - | RX0 | Main Serial Interface with Pi | Serial Coms with Pi |
 |  - | TX0 | Main Serial Interface with Pi | Serial Coms with Pi |
