@@ -1,21 +1,23 @@
 
 # Exercises 
 
-[[Lesson-1:-Let-There-Be-Light]]
+[[1:-Let-There-Be-Light]]
 
-[[Lesson-2:-Electricity-Oxygen-For-Robots]]
+[[2:-Electricity-Oxygen-For-Robots]]
 
-[[Lesson-3:-Making-Circuits-Intelligent]]
+[[3:-Making-Circuits-Intelligent]]
 
 [[4: Blinking With the Raspberry Pi]]
 
-[[5: Sensing the world]]
+[[5: Robot Action with Servo's]]
 
-[[6: Flow Control with a Diode]]
+[[6: Pulse Width Modulation]]
 
-[[7: Robot Braincells: Transistors]]
+[[7: Sensing The World with Ultrasound]]
 
-[[8: Pulse Width Modulation]]
+[[8: Moving with Motor Control]]
+
+[[9: Closing the Loop With Encoders]]
 
 # Electronics
 
@@ -26,6 +28,8 @@
 [[Potentiometers]]
 
 [[Integrated-Circuits]]
+
+[[Diodes Flow Control]]
 
 [[Transistors]]
 
