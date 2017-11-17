@@ -32,7 +32,7 @@ This section will help you know what all the IO pins for both the Raspberry Pi a
 
 ## Raspberry Pi Pin Mappings 
 
-|  **Sys. Addr.** | **Where to Find? ** | **Default Config** | **Intended Use** | **Special  Function ** |
+|  **Sys. Addr.** | **Where to Find?** | **Default Config** | **Intended Use** | **Special  Function** |
 |  :------: | :------: | :------: | :------: | :------: |
 |  2 | H4-8 | GPIO 2 | I2C interfacing + General IO | SDA1, I2C |
 |  3 | H4-9 | GPIO 3 | I2C interfacing + General IO | SCL1, I2C |
