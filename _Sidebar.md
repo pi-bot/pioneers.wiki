@@ -17,8 +17,20 @@
 
 [[8: Pulse Width Modulation]]
 
+# Electronics
+
+[[Intro-To-Electronics]]
+
+[[Capacitors]]
+
+[[Potentiometers]]
+
+[[Integrated-Circuits]]
+
+[[Transistors]]
+
 
 # Other
 [[PiBot-Audio.---making-Sound]]
-
+[[PiBot-Pin-Mapping-&-Pin-Assignment]]
 [[Troubleshooting]]
