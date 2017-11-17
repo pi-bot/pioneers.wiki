@@ -1,3 +1,5 @@
+# Pushing Buttons 
+
 The button in the Kit represents a basic sensor and human interface device (HID). This guide introduces a circuit that incorporates the stand along button supplied with the E-kit. We'll also look at the topic of **bouncing** with switches. 
 
 Firstly here is a basic circuit that incorporates the switch.
@@ -35,9 +37,9 @@ This shows that electrically when a button is pressed there chaotic and unpredic
 
 See the exercises for the basic sketch that demonstrates debouncing  **Examples>Electronics>ButtonDebounce.ino** and the completed ButtonSmart sketch with the inclusion of debouce: **Examples>Electronics>ButtonSmartDebounce.ino**
 
-## Potentiometers
+# Potentiometers
 
-A potentiometer is another useful input device that gives an variable analogue reading.  The classic use-case you can image with the use of an audio mixing desk.  All the knobs that adjust the various levels can be thought of as potentiometers. In the associated code example the included hardware is used to vary the the brightness of an led (**Potentiometer.ino**) as well as the tone of the Piezo Buzzer (**Potentiometer2.ino**) . 
+A potentiometer is another useful input device that gives an variable analogue reading.  The classic use-case you can image with the use of an audio mixing desk.  All the knobs that adjust the various levels can be thought of as potentiometers. In the associated code example the included hardware is used to vary the the brightness of an led (**Potentiometer.ino**) as well as the tone of the Piezo Buzzer (**Potentiometer2.ino**). The circuit for using the potentiometer is given below:
 
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/el-pot1.jpg" width="100%">
 
