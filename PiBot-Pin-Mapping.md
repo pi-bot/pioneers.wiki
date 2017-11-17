@@ -42,8 +42,8 @@ The following Pin Mapping Tables will let you know the following:
 |  18, A4 | H3-5, (SDA0) | Gen IO + I2C interface | SDA0, Analog |
 |  19, A5 | H3-6, (SCL0) | Gen IO + I2C interface | SCL0, Analog |
 |  - | RST-Button + Pi Pin 7 | MCU Reset Pin (Controlled by button or Pi) | Reset Pin |
-|  - | RX0 | Main Serial Interface with Pi | Serial Coms with Pi |
-|  - | TX0 | Main Serial Interface with Pi | Serial Coms with Pi |
+|  - | - | Main Serial Interface with Pi | RX0 |
+|  - | - | Main Serial Interface with Pi | TX0 |
 |  2 | H2-4, INT0(ENC-1A) | Interupt for right encoder + Gen IO | PWM,INT0 |
 
 Please copy/paste or print this table for use as a reference when assigning pins in your code. 
