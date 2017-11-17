@@ -4,14 +4,15 @@ This section will help you know what all the IO pins for both the Raspberry Pi a
 
 There are many IO pins for you to use and control on the PiBot and this overview will let you know exactly how to find each pin both physically on the board and also in your code. 
 
+
+## 
+Pin Mapping Table Details Explained
 The following Pin Mapping Tables will let you know the following:
 
 - **Sys. Addr.** This is the address number of the pin as used from the Operating System and software programs. This is the reference to assign pins in your code. 
 - **Where to Find?** This gives you a physical reference to the pin. Each pin is broken out to a specific header. The red ones are for pins coming from the MCU and the red pins are coming from the Raspberry Pi. The **location map** below gives the reference number for each header.  Header 2 for example will be referenced as H2 in the table.  A pin with the location *H2-3* is found on the Header 2 and is the 3rd pin across. The pins may also be connected to specific bits of hardware and this is also indicated in the table.  (e.g. the MCU pin 20 is connected to the left motor encoder etc.) 
 - **Intended Use** This is the intended use for each pin.  You will see that many pins can be used generally for either input or outputs and its up to you how and what you use the pin for. 
 - **Special Function** Finally many pins have specific special functions and these are also detailed in the tables. This includes specific use in the PiBot such as Audio Output as well as use in I2C or Serial Interfacing.    
-
-
 
 
 ## MCU Pin Mappings 
@@ -42,6 +43,7 @@ The following Pin Mapping Tables will let you know the following:
 |  - | TX0 | Main Serial Interface with Pi | Serial Coms with Pi |
 |  2 | H2-4, INT0(ENC-1A) | Interupt for right encoder + Gen IO | PWM,INT0 |
 
+Please copy/paste or print this table for use as a reference when assigning pins in your code. 
 
 ## Raspberry Pi Pin Mappings 
 
@@ -73,6 +75,8 @@ The following Pin Mapping Tables will let you know the following:
 |  26 | S1-3 | Stepper Control (S1) |  |
 |  20 | S1-4 | Stepper Control (S1) |  |
 |  21 | S1-5 | Stepper Control (S1) |  |
+
+Please copy/paste or print this table for use as a reference when assigning pins in your code.
 
 * **N.B.** There is a single misprint on the PCB board.  Near the Stepper Motor Header S1 *1* should say *16*.
 
