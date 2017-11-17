@@ -79,7 +79,7 @@ Please copy/paste or print this table for use as a reference when assigning pins
 |  20 | S1-4 | Stepper Control (S1) |  |
 |  21 | S1-5 | Stepper Control (S1) |  |
 
-Please copy/paste or print this table for use as a reference when assigning pins in your code.
+For the Raspberry Pi the Sys. Addr. numbers are referring the the GPIO numbers as used in the code. 
 
 * **N.B.** There is a single misprint on the PCB board.  Near the Stepper Motor Header S1 *1* should say *16*.
 
