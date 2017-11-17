@@ -4,9 +4,12 @@ This section will help you know what all the IO pins for both the Raspberry Pi a
 
 There are many IO pins for you to use and control on the PiBot and this overview will let you know exactly how to find each pin both physically on the board and also in your code. 
 
+Where possible the the pin numbers as referenced in the software have been marked on the board next to each pin. Where this has not been possible the diagram below can be used to fill in the gaps: 
 
-## 
-Pin Mapping Table Details Explained
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/PinMapping-1.jpg" width="100%">
+
+
+## Pin Mapping Table Details Explained
 The following Pin Mapping Tables will let you know the following:
 
 - **Sys. Addr.** This is the address number of the pin as used from the Operating System and software programs. This is the reference to assign pins in your code. 
