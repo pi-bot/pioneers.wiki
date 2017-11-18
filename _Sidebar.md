@@ -21,7 +21,7 @@
 
 # Electronics
 
-[[Intro-To-Electronics]]
+[[Intro To Electronics]]
 
 [[Capacitors]]
 
