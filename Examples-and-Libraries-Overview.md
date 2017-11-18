@@ -1,35 +1,16 @@
 
-# Examples 
-This replaces the default Arduino Examples Folder and focused on learning and development specifically with the PiBot. 
+Examples and Libraries are used to contain all the code for the Arduino IDE and PiBot MCU. They replace the default Arduino Examples and Library folders and are focused on learning and development specifically with the PiBot.  The difference between them is that the **Libraries** locate specific code libraries for use with the PiBot as well as examples of the libraries use. The **Examples** are focused on presenting examples that follow the **wiki*s learning content and cover a number of key themes. 
 
--**01-PiBotBasics** 
--**02-Electronics**
--**03-Analog**
--**04-Programming**
--**05-Communication**
--**06-PiBot-API**
+## Examples Overview 
 
+- **01-PiBotBasics** Covers the basics and how to use all the PiBot hardware connected to the MCU.
+- **02-Electronics** Covers the use of electronic components in circuits and code. Supports the E-Kit. 
+- **03-Analog** Covers the use of the arduino's analog pins specifically.
+- **04-Programming** A port of the Arduino Programming examples showing examples of core programming techniques. 
+- **05-Communication** Examples dedicated to showing the use of serial functions and communications between the MCU and Raspberry Pi.
+- **06-PiBot-API** Examples leading towards the development of a two-way API for use with Python and the PiBot MCU. 
+- **X-HardwareTests** Examples sketches that test all the PiBot hardware.
 
-The benefit is with creating an API between the Raspberry Pi and the MCU. The high speed serial interface can then be used to transport large amounts of data and commands. An obvious use case for this is to delegate navigation and position control to the MCU. From the Raspberry rather than sending low level commands to hardware (e.g. put left/right on for a given time interval, read encoder values, adjust speed and power to each motor etc) clean and simple higher level commands can be given. 
-For instance (move forward 3 meters at 50% speed, and at a 14 degree angle, - let me know when you get there).
+**N.B.** The config scripts in the repo automatically replace and configure these folders for the Arduino IDE.  
 
-
-
-
-(https://playground.arduino.cc/Interfacing/Python)
-
-
-## PyCmdMessenger
-
-The message format is:
-
-Cmd Id, param 1, [...] , param N;
-Although the field separator ',' and command separator ';' can be changed
-
-The library can
-
-both send and receive of commands
-Both write and read multiple arguments
-Both write and read all primary data types
-Attach callback functions any received command
-The library supports any primary data types, and zero to many multiple arguments. Arguments can either be sent in plain text (to be human readable) or in binary form (to be efficient).
+More details for each folder can be found in the **readMe.md** overviews contained in each Example directory in the repo.
