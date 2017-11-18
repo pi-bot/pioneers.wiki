@@ -25,13 +25,15 @@
 
 [[Capacitors]]
 
-[[Potentiometers]]
+[[More Sense with Buttons and a Potentiometer]]
 
-[[Integrated-Circuits]]
+[[Buzzing and Light Detection]]
 
 [[Diodes Flow Control]]
 
-[[Transistors]]
+[[Transistors Robot Building Blocks]]
+
+[[Integrated Circuits]]
 
 
 # Other
