@@ -1,10 +1,24 @@
-Servo's are classic mechanical actuators used for rotations around a 180 degree arc. The servo supplied with the piBot are small and lightweight servo's that were developed originally for hobby aeroplane rudder controls. This serve well to control the tilt mechanism of the camera in our robot. 
+Servo's are classic mechanical actuators used for rotations around a 180 degree arc. The servo supplied with the piBot are small and lightweight servo's that were developed originally for hobby aeroplane rudder controls. This servo works well to control the tilt mechanism of the camera in our robot. 
 
 Both the Raspberry Pi and MCU can control servo's and this guide will show example code for both. By default the pan and tilt control is given to the Raspberry Pi as it is more straight-forward to co-ordinate with the camera. 
 
-The fist sketch uses direct code to adjust the PWM on the servo's data input to adjust it's angle.  The second sketch uses the the arduino servo library. A library is a set of functions that do the **heavy** lifting for a task and also take care of lower level considerations on your behalf. They are useful as they enable you to focus only on the parameters that you want to change in the device without needing to get involved in underlying details and issues. For the arduino useful libraries are usually open-sourced and public, and take advantage of wide use and corrections to any issues. 
+There are two sketches to demonstrate the control of the serve:
+- **Servo1** uses the arduino **Servo library** for easy set up and control of the servo.
+- **ServoControl** does not use a library and controls the servo from first principles using something called Pulse Width Modulation (PWM)
 
-Code for the Raspberry Pi:
+## Note on Using Libraries
+A library is a set of functions that do the **heavy lifting** for a task and also take care of lower level considerations on your behalf. They are useful as they enable you to focus only on the parameters that you want to change in the device without needing to get involved in underlying details and issues. For the arduino useful libraries are usually open-sourced and public, and take advantage of wide use and tried and tested code. 
+
+## Note on Using PWM
+PWM or Pulse Width Modulation is the technique for altering the time that a digital pin remains on for signal control as well as the control of electrical power. Each digital pin can turn on or off very quickly and by turning the pin off and on for specific time periods and cycles.  The servo is one such device that uses the PWM value to determine the power and resultant angle turn of its motor and mechanism.  See [her] for a more complete explanation with illustrations. 
+
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/pwm.JPG" width="80%" align="center">
+
+
+## PWM on the Raspberry Pi
+Where as most multi process general purpose CPU's would struggle to deliver consistent PWM signals specific techniques can be used with the Raspberry Pi in order for it to deliver PWM accurately.  Libraries and low level functions can be used to make this simple.  
+
+For controlling the camera it makes sense to alter the tilt using Python so that the camera can be controlled at the same time.
 
 ```
 import RPi.GPIO as GPIO
