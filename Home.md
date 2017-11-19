@@ -31,6 +31,9 @@ Exercises and pages marked in blue are complete. Pages marked in red are planned
 
 A complete basic guide to the arduino is recommended: [**Programming Arduino Getting Started Sketches** by **Simon Monk** - second edition](https://www.amazon.co.uk/Programming-Arduino-Getting-Started-Sketches/dp/1259641635)
 
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/simonsBook_.jpg" width="100%">
+
+
 Our example code draws from some of the lessons and examples in this (Simonk Monk's repo for the book is found [here](https://github.com/simonmonk/programming_arduino_ed2))
 
 
