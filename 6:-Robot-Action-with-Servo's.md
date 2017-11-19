@@ -10,7 +10,7 @@ There are two sketches to demonstrate the control of the serve:
 A library is a set of functions that do the **heavy lifting** for a task and also take care of lower level considerations on your behalf. They are useful as they enable you to focus only on the parameters that you want to change in the device without needing to get involved in underlying details and issues. For the arduino useful libraries are usually open-sourced and public, and take advantage of wide use and tried and tested code. 
 
 ## Note on Using PWM
-PWM or Pulse Width Modulation is the technique for altering the time that a digital pin remains on for signal control as well as the control of electrical power. Each digital pin can turn on or off very quickly and by turning the pin off and on for specific time periods and cycles.  The servo is one such device that uses the PWM value to determine the power and resultant angle turn of its motor and mechanism.  See [her] for a more complete explanation with illustrations. 
+PWM or Pulse Width Modulation is the technique for altering the time that a digital pin remains on for signal control as well as the control of electrical power. Each digital pin can turn on or off very quickly and by turning the pin off and on for specific time periods and cycles.  The servo is one such device that uses the PWM value to determine the power and resultant angle turn of its motor and mechanism.  See [here](https://learn.sparkfun.com/tutorials/pulse-width-modulation) for a more complete explanation with illustrations. 
 
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/pwm.JPG" width="80%" align="center">
 
