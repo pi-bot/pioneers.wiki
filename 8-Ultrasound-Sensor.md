@@ -1,7 +1,10 @@
 An Ultrasound Module measures distance by *pinging* out a signal from one if its cone devices and detecting a reflection from its other cone. The **HC-SR04** unit supplied with the PiBot can measure distance from 2 to 400 cm and can be used for many kinds of robotics applications. 
 
-The following guide shows an example whilst the code example is the default from the 'NewPing' arduino library.  
-(http://www.instructables.com/id/Simple-Arduino-and-HC-SR04-Example/)
+The following [guide on instructables](http://www.instructables.com/id/Simple-Arduino-and-HC-SR04-Example/) demonstrates one way of using the module in a robot. 
 
-It would be great if a pioneer wanted to create and share the above project specifically for the PiBot or outline another example on this page. In the past I've used the sensor to demonstrate obstacle avoidance. This works by taking values of the sensor and forcing either turning or reversing motion when the distance value falls below a defined threshold.  If a Pioneer wants to give this ago please do so and edit this page to share your efforts! 
+The code example in the **01PiBotBasics** example folder demonstrates how to use the ultrasound from first principles. Meanwhile the **NewPing** Library examples shows how to use the module more simply taking advantage of the **NewPing** library.   
+
+It would be great if a pioneer wanted to port and share the Instructables project specifically implemented on the PiBot.
+In the past I've used the sensor to demonstrate obstacle avoidance as a classic autonomous behavior example in robotics. . This works by taking values of the sensor and forcing either turning or reversing motion when the distance value falls below a defined threshold.  If any Pioneer wants to give this ago as well and share their experience on this page that would be amazing!
+
 
