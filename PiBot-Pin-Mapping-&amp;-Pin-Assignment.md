@@ -22,21 +22,21 @@ The following Pin Mapping Tables will let you know the following:
 
 |  **Sys. Addr.** | **Where to find?** | **Intended Use ** | **Special Functions** |
 |  :------: | :------: | :------: | :------: |
-|  3 | H1-2, (ENC-2A) | Interupt for left encoder + Gen IO | PWM, INT1 |
-|  4 | H3-1 | Gen IO +  Serial Inteface |   |
+|  3 | H1-2, (ENC-2A) | Interrupt for left encoder + Gen IO | PWM, INT1 |
+|  4 | H3-1 | Gen IO +  Serial Interface |   |
 |  5 | Servo2 | Servo (or other 3 pin device) + PWM | PWM |
 |  6 | Servo1 | Servo (or other 3 pin device) + PWM | PWM |
 |  7 | H2-1, (D-RM) | Direction for Right Motor + Gen IO |  |
 |  8 | H1-5, (D-LM) | Direction for Left Motor + Gen IO |  |
 |  9 | H1-4, (PWM-LM) | Speed Control Left Motor + Gen IO | PWM |
 |  10 | H2-2, (PWM-RM) | Speed Control Right Motor + Gen IO | PWM,SS0 |
-|  11 | H3-2(MOSI) | Gen IO +  Serial Inteface | PWM,MOSI0 |
-|  12 | H3-3(MISO) | Gen IO +  Serial Inteface | MISO0 |
-|  13 | H3-4, (SCK0) | Gen IO +  Serial Inteface | SCK0 |
+|  11 | H3-2(MOSI) | Gen IO +  Serial Interface | PWM,MOSI0 |
+|  12 | H3-3(MISO) | Gen IO +  Serial Interface | MISO0 |
+|  13 | H3-4, (SCK0) | Gen IO +  Serial Interface | SCK0 |
 |  20,A6 | H1-3, (ENC-1B) | left Encoder + Gen IO | Analog |
 |  21,A7 | H2-3, (Enc-2B) | right Encoder + Gen IO | Analog |
 |  14,A0 | U 3  | Receive pin for ultrasound  + Gen IO | Analog |
-|  15,A1 | H5-3, Neopixel | Driviing onboard Neopixels + Gen IO | Analog |
+|  15,A1 | H5-3, Neopixel | Driving onboard Neopixels + Gen IO | Analog |
 |  16, A2 | H5-2, Button | onboard Button + Gen IO | Analog |
 |  17, A3 | U 2  | Send pin for ultrasound  + Gen IO | Analog |
 |  18, A4 | H3-5, (SDA0) | Gen IO + I2C interface | SDA0, Analog |
@@ -44,7 +44,7 @@ The following Pin Mapping Tables will let you know the following:
 |  - | RST-Button + Pi Pin 7 | MCU Reset Pin (Controlled by button or Pi) | Reset Pin |
 |  - | - | Main Serial Interface with Pi | RX0 |
 |  - | - | Main Serial Interface with Pi | TX0 |
-|  2 | H2-4, INT0(ENC-1A) | Interupt for right encoder + Gen IO | PWM,INT0 |
+|  2 | H2-4, INT0(ENC-1A) | Interrupt for right encoder + Gen IO | PWM,INT0 |
 
 Please copy/paste or print this table for use as a reference when assigning pins in your code. 
 
