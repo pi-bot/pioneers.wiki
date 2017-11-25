@@ -75,5 +75,17 @@ void loop()
    stop();
 }
 ```
+This is where you can define the functions:
 
+```
+void forward()
+{
+ analogWrite(speedpinA,spead);//input a simulation value to set the speed
+ analogWrite(speedpinB,spead);
+ digitalWrite(pinI4,HIGH);//turn DC Motor B move clockwise
+ digitalWrite(pinI3,LOW);
+ digitalWrite(pinI2,LOW);//turn DC Motor A move anticlockwise
+ digitalWrite(pinI1,HIGH);
+}
+```
   
