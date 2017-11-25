@@ -49,6 +49,31 @@ A more developed implementation is to add some speed control into the UI. This c
 
 See [here](http://forum.arduino.cc/index.php?topic=196023.0) For someone wishing to do the same with the arduino and Raspberry Pi
 
+Here is a piece of sketch that translates the input:
+```
+void loop()
+{
+ input = Serial.read();
 
+ if (input == 'F') 
+ {
+     forward(); 
+ }
+ if (input == 'B')
+ {
+     backward();
+ }
+ if (input == 'L') 
+ {
+     left();
+ }
+ if(input == 'R')
+ {
+     right();
+ }
+ else
+   stop();
+}
+```
 
   
