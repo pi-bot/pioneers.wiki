@@ -47,8 +47,7 @@ A more developed implementation is to add some speed control into the UI. This c
 - *d* quadruple speed 
 
 
-
-
+See [here](http://forum.arduino.cc/index.php?topic=196023.0) For someone wishing to do the same with the arduino and Raspberry Pi
 
 
 
