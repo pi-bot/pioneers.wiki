@@ -11,6 +11,7 @@ Firstly lets look at controlling the DC motors directly.
 
 ## Direct Control of the DC motors
 In electronics an [H-Bridge](https://en.wikipedia.org/wiki/H_bridge) is a specific circuit used to control DC motors as well as other applications. The PiBot uses an dedicated **IC** that integrates an H-Bridge and allows simple control of the left and right motors at a higher level.  The table shows the assignment of the MCU's pins to the motor controller as well as the encoders:
+
 |  **MCU pin** | **Spec. Pin Use** |  **Motor Controller Function** | **Signal** |
 |  :------: | :------: | :------: | :------: |
 |  8 | - | Direction for Left Motor | 0=Forward, 1=Backwards |
