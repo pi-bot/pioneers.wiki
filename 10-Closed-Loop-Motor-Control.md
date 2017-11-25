@@ -1,3 +1,5 @@
+N.B. THIS PAGE IS WIP
+
 A lot of work in the project has gone into developing a **closed loop** motor control system for the PiBot. 
 This is done using a very common and low-cost DC motor as well as a low-cost and simple to understand gear-assembly.
 
@@ -24,6 +26,30 @@ In electronics an [H-Bridge](https://en.wikipedia.org/wiki/H_bridge) is a specif
 |  21 | - | right Encoder | High(1) at each HE Pulse |
 
 
-## Issues with direct control 
+## Arduino Sketch for motor control
+
+The idea is to crate a sketch that controls the movement of the robot according to key presses on the keyboard.  The DC motor library is to be used and this can take speed values for each motor from **-400** to **+400**. Negative numbers represent going backwards and **0** represents the stationary motor.
+
+As a simple User Interface I decided that a the group of direction keys as well as the shift key above could be used in the following ways:
+
+- **left arrow key** used to turn the robot to the left
+- **right arrow key** used to turn the robot to the right
+- **forward arrow key** used to move the robot forward 
+- **backward arrow key** used to move the robot backward
+- **shift key** used to STOP the robot 
+
+A simple implementation of the user interface is found in sketch:
+
+A more developed implementation is to add some speed control into the UI. This can be done by introducing a **speed multiplier**.  
+- *z* single speed 
+- *x* double speed
+- *c* triple speed 
+- *d* quadruple speed 
+
+
+
+
+
+
 
   
