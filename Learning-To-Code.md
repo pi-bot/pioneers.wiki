@@ -7,7 +7,7 @@ A core purpose of the PiBot project is to stimulate the learning of programming.
 
 My sincere belief is that programming can actually be far *easier* than reading and writing and with the right approach and methods the next generation of learners will prove this.  Pioneers have the full range of abilities from complete novice to seasoned professionals so I have tried to pitch this content to a wide audience.  
 
-I will not attempt to teach programming directly as part of the wiki however this page will give pointers for other resources where a comprehensive learning of specific languages can be found.   The Pibot is intended as a practical focus for the learning of coding and anything learnt elsewhere can easily be applied to the PiBot.  
+I will not attempt to teach programming directly as part of this *wiki*, however, this page will give pointers for other resources where a comprehensive learning of the specific languages can be found.   The Pibot is intended as a practical focus for the learning of coding and anything learnt elsewhere can easily be applied to the PiBot.  
 
 ## Learning C++ and Arhduino Wiring
 The *wiring* language used in the arduino IDE a sub-set of C++ and has been adopted for quick learning. There are many books, courses and online resources for learning this and I'll mention just a few here:
@@ -18,6 +18,11 @@ The *wiring* language used in the arduino IDE a sub-set of C++ and has been adop
 
 In the PiBot Pioneers **Examples** folder the official arduino set of sketches for learning programming are found in the **programming folder**.
 
+## Learning Python 
+As with C++ there are many and varied ways of learning Python.  It also helps if you have learnt something like C++ first. As 
+- [Learn Python](https://www.learnpython.org/) is a free online resource for learning the basics of python quickly.
+- **Simon Monk** also has written [Programming the Raspberry Pi](https://www.amazon.co.uk/Programming-Raspberry-Pi-Second-Getting/dp/1259587401) that appears to be most popular and well received with beginners. 
+- [Online Resources](https://wiki.python.org/moin/BeginnersGuide/Programmers) for beginners guides from [Python.org](https://www.python.org). Also their [Introductory Books page](https://wiki.python.org/moin/IntroductoryBooks) covers introductory books for python as well as specialists areas such as machine vision.
 
  <p align="center">
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/learn-to-code1.jpg" width="100%">
