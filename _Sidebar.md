@@ -81,6 +81,8 @@
 
 # References
 
+[[Bibliography]]
+
 [[PiBot Audio.   making Sound]]
 
 [[PiBot Pin Mapping & Pin Assignment]]
