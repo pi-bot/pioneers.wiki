@@ -25,13 +25,44 @@ As this page title implies there are several ways of communicating with the MCU 
 In actual fact there are several ways to send and receive serial data through the Raspberry Pi's interfaces and we'll cover a couple of new ones here.
 
 ### From the Command Line
-Any character or data can be sent to the MCU directly from the Linux command line. 
+Any character or data can be sent to the MCU directly from the Linux command line. (Use the readSerial.ino sketch in the Arduino IDE and open it's serial console to see the serial output.)
 
 ```bash
-sudo sh -c 'echo -n "Hi from Pi" >/dev/ttyAMA0'
+sudo sh -c 'echo -n "Hi from Pi" >/dev/ttyS0'
+```
+This demonstrates the Bash syntax for routing any text to its serial interface. We can also of course *pipe* any return value to the serial interface this way.
+
+```bash
+sudo date >/dev/ttyS0'
 ```
 
+We can also use some basic program structures:
 
+```bash
+while true;do sudo sh -c 'echo -n "Hello " >/dev/ttyS0';done
+```
+or:
+
+```bash
+for i in $(seq 1 10);do sudo sh -c 'echo -n "Hello again! " >/dev/ttyS0';sleep 0.5;done
+```
+Finally we also can easily write to serial in a bash script:
+
+```bash
+#!/bin/bash
+for i in $(seq 1 5)
+do
+  echo -n "H" >/dev/ttyS0
+  sleep 0.5
+done
+# Save this code as "sendh.sh", give it execute permissions with "chmod +x sendh.sh" and run with "sudo ./sendh.sh"
+```
+
+### Serial with Python 
+
+As is standards with any programming languages reading and writing over serial interfaces in python is straight-forward. 
+
+TBC 
 
 
 
