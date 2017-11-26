@@ -14,16 +14,16 @@ A library is a set of functions that do the **heavy lifting** for a task and als
 
 ## Note on Using PWM
 PWM or Pulse Width Modulation is the technique for altering the time that a digital pin remains on for signal control as well as the control of electrical power. Each digital pin can turn on or off very quickly and by turning the pin off and on for specific time periods and cycles.  The servo is one such device that uses the PWM value to determine the power and resultant angle turn of its motor and mechanism.  See [here](https://learn.sparkfun.com/tutorials/pulse-width-modulation) for a more complete explanation with illustrations. 
-
+<p align="center">
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/pwm.JPG" width="80%" align="center">
-
+</p>
 
 ## PWM on the Raspberry Pi
 Where as most multi process general purpose CPU's would struggle to deliver consistent PWM signals specific techniques can be used with the Raspberry Pi in order for it to deliver PWM accurately.  Libraries and low level functions can be used to make this simple.  
 
 For controlling the camera it makes sense to alter the tilt using Python so that the camera can be controlled at the same time.
 
-```
+```python
 import RPi.GPIO as GPIO
 import time
 
