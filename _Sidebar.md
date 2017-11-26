@@ -45,7 +45,7 @@
 
 # 02 Bring Robot 2 Life
 
-[[PiBot Audio -making Sound]]
+[[PiBot Audio: making Sound]]
 
 [[Moving and Shaking]]
 
