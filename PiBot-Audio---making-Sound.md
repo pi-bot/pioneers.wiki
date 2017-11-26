@@ -3,18 +3,18 @@ The PiBot has basic audio amplification and implements a re-route of the Raspber
 First thing to make sure that audio is coming out of the analogue min-jack port of the Raspberry Pi.  By default I have found that the audio is configured to be directed to through the HDMI cable.  
 
 To redirect to analogue output use the following command:
-```
+```bash
 sudo amixer cset numid=3 1
 ```
 See [here](https://www.raspberrypi.org/documentation/configuration/audio-config.md) for a full explanation for configuring the audio outputs. 
 
 To confirm the audio is output to the mini-jack I plugged in some headphones and turned the volume up.  Then I ran the test:
-```
+```bash
 speaker-test -t wav
 ```
 
 The next step is to re-assign the GPIO pins to direct audio to the onboard amplifier by: 
-```
+```bash
 sudo sh -c "echo 'dtoverlay=pwm-2chan,pin=18,func=2,pin2=19,func2=2' >> /boot/config.txt"
 ``` 
 The uses the **Device Tree** overlay protocol to reroute the the Raspberry Pi's native stereo audio signal to the two BCM pins that feed the amplifier (GPIO 18 and 19).
@@ -38,7 +38,7 @@ Espeak is currently the easiest way to get robot speech working and it has many 
 
 Speech can then be made from a command line using : `Espeak "hello I am a PiBot" ' 
 There are many warning messages when used like this on the Raspberry Pi and a way to get rid of this is to direct the warning output to Null. E.G. 
-```
+```bash
 sudo espeak "I can talk without any annoying messages!" 2>/dev/null
 ```
 A more complete guide for using Espeak can be found [here](https://www.dexterindustries.com/howto/make-your-raspberry-pi-speak/)
@@ -46,7 +46,7 @@ A more complete guide for using Espeak can be found [here](https://www.dexterind
 ### Google TTS 
 
 There is a port to the Android google TTS engine that does a good job of translating text to speech clearly. Currently I can't see any way of customising the voice apart from altering the language settings (see `pico2way -man`)
-```
+```bash
 sudo apt-get install libttspico-utils
 pico2wave -w botSpeech.wav "Twiddledum Twiddle deee, I'm a robot 1 2 3." && aplay botSpeech.wav
 ```
