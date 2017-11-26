@@ -9,7 +9,9 @@
 
 [[Making-Circuits-Intelligent]]
 
-[[Blinking With the Raspberry Pi]]
+[[Super Sweet Raspberry Pi]]
+
+[[Micro-controller and Multipurpose  - Anatomy of PiBot]]
 
 
 # 01 Robotic Basics 
