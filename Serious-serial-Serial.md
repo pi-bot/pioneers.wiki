@@ -61,12 +61,6 @@ done
 # Save this code as "sendh.sh", give it execute permissions with "chmod +x sendh.sh" and run with "sudo ./sendh.sh"
 ```
 
-### Serial with Python 
-
-As is standards with any programming languages reading and writing over serial interfaces in python is straight-forward. 
-
-TBC 
-
 ### Using Minicom
 
 Minicom is a text-best serial User Interface that is popular and easy to use.  Instead of using the Arduino IDE's serial interface the advantage of minicom is that it can be run over a command line interface remotely (over SSH) and also has a number of useful additional settings. 
@@ -110,3 +104,8 @@ The sketch can now be re-uploaded.
 ino upload -p /dev/ttyS0
 ```
 
+### Serial with Python 
+
+As is standard with many programming languages reading and writing over serial interfaces in python is straight-forward. 
+
+TBC 
