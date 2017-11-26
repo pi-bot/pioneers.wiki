@@ -1,6 +1,7 @@
 An Ultrasound Module measures distance by *pinging* out a signal from one if its cone devices and detecting a reflection from its other cone. The **HC-SR04** unit supplied with the PiBot can measure distance from 2 to 400 cm and can be used for many kinds of robotics applications. 
 
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/ultra.jpg" width="80%" align="center">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/ultra.jpg" width="100%" align="center">
+
 
 The code example in the **01PiBotBasics** example folder demonstrates how to use the ultrasound from first principles. Meanwhile the **NewPing** Library examples shows how to use the module more simply taking advantage of the **NewPing** library.   
 
