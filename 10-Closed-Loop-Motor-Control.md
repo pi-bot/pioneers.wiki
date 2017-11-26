@@ -50,7 +50,7 @@ A more developed implementation is to add some speed control into the UI. This c
 See [here](http://forum.arduino.cc/index.php?topic=196023.0) For someone wishing to do the same with the arduino and Raspberry Pi
 
 Here is a piece of sketch that translates the input:
-```
+```c++
 void loop()
 {
  input = Serial.read();
