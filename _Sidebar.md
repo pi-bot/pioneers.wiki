@@ -1,13 +1,18 @@
 
-# Exercises 
+# 00 Introduction and Getting Started
 
-[[1:-Let-There-Be-Light]]
+[[0:Home]]
 
-[[2:-Electricity-Oxygen-For-Robots]]
+[[1:-Let There Be Light]]
+
+[[2:Electricity - Oxygen For Robots]]
 
 [[3:-Making-Circuits-Intelligent]]
 
 [[4: Blinking With the Raspberry Pi]]
+
+
+# 01 Robotic Basics - Sensors & Actuators + The PiBot MCU
 
 [[5: Robot Action with Servo's]]
 
@@ -15,11 +20,9 @@
 
 [[7: Sensing The World with Ultrasound]]
 
-[[8: Moving with Motor Control]]
+[[: Bit Byte Beep Boop]]
 
-[[9: Closing the Loop With Encoders]]
-
-# Electronics
+## Foundations In Electronics
 
 [[Intro To Electronics]]
 
@@ -36,7 +39,45 @@
 [[Integrated Circuits]]
 
 
-# Other
+# 02 Bringing Your Robot To LIFE
+
+[[PiBot Audio.   making Sound]]
+
+[[Moving and Shaking]]
+
+[[8: Moving with Motor Control]]
+
+
+[[9: Closing the Loop With Encoders]]
+
+# 03 Extending Robot Powers
+
+[[Serious serial Serial]]
+
+[[piBot log of Analog ]]
+
+[[ Speaking Robot ]]
+
+[[ Voice Commanding ]]
+
+# 04 Artificial Intelligence - Control with Automation?
+
+[[Intro to Control and Automation]]
+
+[[ Web App Interfaces ]]
+
+[[ Become a master with a slave]]
+
+# 05 Unleash Your Robot and Take Over the World!
+
+[[ Web App Interfaces ]]
+
+[[ Remote Remote Control ]]
+
+[[ Pioneer Project Ideas and Support ]]
+
+
+# Reference
 
 [[PiBot Audio.   making Sound]]
 
