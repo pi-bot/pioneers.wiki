@@ -1,5 +1,5 @@
 
-# 00 Introduction and Getting Started
+# 00 Getting Started
 
 [[0:Home]]
 
@@ -12,7 +12,9 @@
 [[4: Blinking With the Raspberry Pi]]
 
 
-# 01 Robotic Basics - Sensors & Actuators + The PiBot MCU
+# 01 Robotic Basics 
+
+## Sensors & Actuators + The PiBot MCU
 
 [[5: Robot Action with Servo's]]
 
@@ -21,6 +23,8 @@
 [[7: Sensing The World with Ultrasound]]
 
 [[: Bit Byte Beep Boop]]
+
+[[ Learning Programming ]]
 
 ## Foundations In Electronics
 
@@ -39,7 +43,7 @@
 [[Integrated Circuits]]
 
 
-# 02 Bringing Your Robot To LIFE
+# 02 Bring Robot 2 Life
 
 [[PiBot Audio.   making Sound]]
 
@@ -50,7 +54,7 @@
 
 [[9: Closing the Loop With Encoders]]
 
-# 03 Extending Robot Powers
+## 03 Extending Robot Powers
 
 [[Serious serial Serial]]
 
@@ -60,7 +64,7 @@
 
 [[ Voice Commanding ]]
 
-# 04 Artificial Intelligence - Control with Automation?
+## 04 Artificial Intelligence - Control with Automation?
 
 [[Intro to Control and Automation]]
 
@@ -68,7 +72,7 @@
 
 [[ Become a master with a slave]]
 
-# 05 Unleash Your Robot and Take Over the World!
+# 03 Unleash Your Robot and Take Over the World!
 
 [[ Web App Interfaces ]]
 
@@ -77,7 +81,7 @@
 [[ Pioneer Project Ideas and Support ]]
 
 
-# Reference
+# References
 
 [[PiBot Audio.   making Sound]]
 
