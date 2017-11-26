@@ -24,7 +24,7 @@
 
 [[Bit Byte Beep Boop]]
 
-[[Learning Programming]]
+[[Learning To Code]]
 
 ## Foundations In Electronics
 
