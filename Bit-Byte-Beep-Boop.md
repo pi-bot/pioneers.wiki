@@ -12,13 +12,11 @@ The **byte** exists as a grouping of 8 bits and was historically used to represe
 - 1,024 megabytes = 1 gigabyte
 - 1,024 gigabytes = 1 terabyte
 
-The maximum number of variations of binary sequences of 8 bits is **256**. (28	=	256)
-Two virtual AI agents hit [the news]( https://www.fastcodesign.com/90132632/ai-is-inventing-its-own-perfect-languages-should-we-let-it) recently for speaking to one another in a new language they created. 
+The maximum number of variations of binary sequences of 8 bits is **256** (2 to the power of 8).  As well as character encoding the **256** number of possibilities of the *byte* also makes it practical for many other applications. In the PiBot MCU, for example the **PWM** signals approximate to *256* discrete values. 
+
+The *byte* is also the basic packet size for all **serial communications**.  As we develop interfaces between the MCU and the Raspberry Pi it will become clear how a basic understanding of *bits and bytes* will help us progress quickly. 
+
+### Aside
+Two virtual AI agents hit [the news]( https://www.fastcodesign.com/90132632/ai-is-inventing-its-own-perfect-languages-should-we-let-it) recently for speaking to one another in a new language that they created.  Whist language between humans has always been fundamentalist to communication the same is true between humans and robots as well as robots and robots. As robots become more sophisticated, so too will their languages, and before we can master programming and interface languages it will be vital to know the basics well. 
 
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robotJoke.gif" width="50%" align="middle">
-
-\pi
-
-\infty
-
-n^2
