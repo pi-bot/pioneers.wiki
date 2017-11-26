@@ -20,8 +20,6 @@
 
 [[Robot Action with Servo's]]
 
-[[Pulse Width Modulation]]
-
 [[Sensing The World with Ultrasound]]
 
 [[Bit Byte Beep Boop]]
@@ -86,5 +84,7 @@
 [[PiBot Audio.   making Sound]]
 
 [[PiBot Pin Mapping & Pin Assignment]]
+
+[[Pulse Width Modulation]]
 
 [[Troubleshooting]]
