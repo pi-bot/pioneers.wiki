@@ -1,6 +1,6 @@
 For both humans and robots **language** is inseparable from **understanding**. In its most basic form learning now about **bits** and **bytes** will serve you well learning robotics more generally. 
 
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robot-jokes-for-kids.jpg" width="38%" align="left"><img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robotJoke.gif" width="60%" align="right">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robot-jokes-for-kids.jpg" width="36%" align="left"><img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robotJoke.gif" width="60%" align="right">
 
 The **1**s and **0**s that form the basis for digital electronics and computing are described as *bits*. They are as fundamental to robotics as atoms are to chemistry. 
 
