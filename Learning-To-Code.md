@@ -26,9 +26,9 @@ As with C++ there are many and varied ways of learning Python.  It also helps if
 
 ## Learning Linux and Bash
 
-Not only does [Linux](https://en.wikipedia.org/wiki/Linux) have the widest user base for general computing (thanks to Android), it is also the leading operating system for servers, super-computers as well as small format computers like the Raspberry Pi.  (See link for full explanation and history.) 
+Not only does [Linux](https://en.wikipedia.org/wiki/Linux) have the widest user base for general computing (thanks to Android), it is also the leading operating system for servers, super-computers, and small format computers like the Raspberry Pi.  (See link for full explanation and history.) 
 
-Linux and its command line shell Bash are important to learn for numerous technical professions and can open up a world of free and useful software for the hobbyist.  Here's a brief list of where to learn more about using linux and the bash command line:
+Linux, and its command line shell Bash, are important to learn for numerous technical professions and can open up a world of free and useful software for the hobbyist.  Here's a brief list of where to learn more about using linux and the bash command line interface:
 
 
 - [Bash Guide](http://guide.bash.academy/) from the Bash Academy - looks like a modern and direct way of learning bash/ (still in development)
