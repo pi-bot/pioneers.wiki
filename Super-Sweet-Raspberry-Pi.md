@@ -44,7 +44,7 @@ Blink(int(iterations),float(speed))
 
 
 
-The raspberry Pi has 28 IO pins to control whilst the on-board micro-controller has about 20. 
+The raspberry Pi has 28 IO pins to control whilst the on-board micro-controller has about 20. See the [PiBot pin mapping and Pin assignment reference] (https://github.com/pi-bot/pioneers/wiki/PiBot-Pin-Mapping-%26amp%3B-Pin-Assignment) for a complete diagram and table of all the PiBots' IO.
 
 Now that you have used both systems to operate an LED its worth looking at the key differences and advantages of each system.
 
