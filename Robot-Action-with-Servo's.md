@@ -1,7 +1,7 @@
 Servo's are classic mechanical actuators used for rotations around a 180 degree arc. The servo supplied with the piBot are small and lightweight servo's that were developed originally for hobby aeroplane rudder controls. This servo works well to control the tilt mechanism of the camera in our robot. 
-
+<p align="center">
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/servos.jpg" width="80%" align="center">
-
+</p>
 
 Both the Raspberry Pi and MCU can control servo's and this guide will show example code for both. By default the pan and tilt control is given to the Raspberry Pi as it is more straight-forward to co-ordinate with the camera. 
 
