@@ -2,7 +2,7 @@
 
 For electronics PWM is used to control the amount of electrical power by reducing varying the amount of time that a signal is easier high(on) or low (off).  Its best described by way of a graphs:
 
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/pwm.JPG" width="100%">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/Arduino-PWM-2.png" width="100%">
 
 N.B. The PiBot is running at 3.3V (not the 5v indicated in the graphs above).
 
