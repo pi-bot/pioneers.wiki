@@ -31,7 +31,7 @@ Not only does [Linux](https://en.wikipedia.org/wiki/Linux) have the widest user 
 Linux, and its command line shell Bash, are important to learn for numerous technical professions and can open up a world of free and useful software for the hobbyist.  Here's a brief list of where to learn more about using linux and the bash command line interface:
 
 
-- [Bash Guide](http://guide.bash.academy/) from the Bash Academy - looks like a modern and direct way of learning bash/ (still in development)
+- [Bash Guide](http://guide.bash.academy/) from the Bash Academy - looks like a modern and direct way of learning bash (still in development)
 - [Learn Shell](http://www.learnshell.org/) An interactive introduction to using Bash.  [Here](https://www.cyberciti.biz/open-source/learning-bash-scripting-for-beginners/) is another comprehensive guide that is thorough but wordy. 
 - [Linux Tutorial](https://ryanstutorials.net/linuxtutorial/) by a seasoned teacher Ryan Chadwick. Well written and complete.
 
