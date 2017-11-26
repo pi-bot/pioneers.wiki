@@ -14,9 +14,9 @@ The *wiring* language used in the arduino IDE a sub-set of C++ and has been adop
 
 - [Arduino Notebook](https://playground.arduino.cc/uploads/Main/arduino_notebook_v1-1.pdf) covers the basics of programming in the arduino, compliments the PiBot programming examples perfectly. 
 - [Arduino Tutorials](https://www.arduino.cc/en/Tutorial/HomePage) - the official arduino online tutorials
-- **Simon Monk** has been found to be a great author/instructor that rights concisely and in *plain english* His [Getting Started with](https://www.amazon.co.uk/Programming-Arduino-Getting-Started-Sketches/dp/1259641635) and [Going Further With](https://www.amazon.co.uk/Programming-Arduino-Next-Steps-Sketches/dp/0071830251) Sketches books serve as intro's to the arduino and C++ programming and are hard to beat. 
+- **Simon Monk** has been found to be a great author/instructor that rights concisely and in *plain english*. His [Getting Started with](https://www.amazon.co.uk/Programming-Arduino-Getting-Started-Sketches/dp/1259641635) and [Going Further With](https://www.amazon.co.uk/Programming-Arduino-Next-Steps-Sketches/dp/0071830251) Sketches books serve as intro's to the arduino and C++ programming and are hard to beat. 
 
-
+In the PiBot Pioneers **Examples** folder the official arduino set of sketches for learning programming are found in the **programming folder**.
 
 
  <p align="center">
