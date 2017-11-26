@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robotRises.jpg" width="90%" align="middle">
+</p>
+
 Welcome to the Pioneers wiki!  This is to be used to help with all the code and aspects of the piBot (as well as design files for laser-cutting).  Please add and edit pages as you see fit for the help of other Pioneers.
 
 # Where to Begin?
