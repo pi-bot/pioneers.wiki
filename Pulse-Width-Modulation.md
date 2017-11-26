@@ -1,4 +1,4 @@
-**P**ulse **W**idth **M**odulation or **PWM** is both a practical and general technique of electronics, as well as a common control mechanism for both sensors and actuators. 
+**P**ulse **W**idth **M**odulation or **PWM** is both a practical and general technique of electronics, as well as a common control mechanism for both sensors and actuators in robotics. 
 
 For electronics PWM is used to control the amount of electrical power by reducing varying the amount of time that a signal is easier high(on) or low (off).  Its best described by way of a graphs:
 
