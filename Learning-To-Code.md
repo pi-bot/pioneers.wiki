@@ -1,14 +1,26 @@
 <p align="center">
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/learn-to-code1.jpg" width="100%">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/learn-to-code-1.jpg" width="100%">
 </p>
 
 A core purpose of the PiBot project is to stimulate the learning of programming. This has never been so useful or easy to learn.  In an increasingly technical society it is become as fundamentally useful as learning to read or write.  
 
 
-My sincere belief is that programming can actually be far *easier* than reading and writing and with the right approach and methods the next generation of learners will prove this.   
+My sincere belief is that programming can actually be far *easier* than reading and writing and with the right approach and methods the next generation of learners will prove this.  Pioneers have the full range of abilities from complete novice to seasoned professionals so I have tried to pitch this content to a wide audience.  
+
+I will not attempt to teach programming directly as part of the wiki however this page will give pointers for other resources where a comprehensive learning of specific languages can be found.   The Pibot is intended as a practical focus for the learning of coding and anything learnt elsewhere can easily be applied to the PiBot.  
+
+## Learning C++ and Arhduino Wiring
+The *wiring* language used in the arduino IDE a sub-set of C++ and has been adopted for quick learning. There are many books, courses and online resources for learning this and I'll mention just a few here:
+
+- [Arduino Notebook](https://playground.arduino.cc/uploads/Main/arduino_notebook_v1-1.pdf) covers the basics of programming in the arduino, compliments the PiBot programming examples perfectly. 
+- [Arduino Tutorials](https://www.arduino.cc/en/Tutorial/HomePage) - the official arduino online tutorials
+- **Simon Monk** has been found to be a great author/instructor that rights concisely and in *plain english* His [Getting Started with](https://www.amazon.co.uk/Programming-Arduino-Getting-Started-Sketches/dp/1259641635) and [Going Further With](https://www.amazon.co.uk/Programming-Arduino-Next-Steps-Sketches/dp/0071830251) Sketches books serve as intro's to the arduino and C++ programming and are hard to beat. 
+
+
+
 
  <p align="center">
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/learn-to-code-1.jpg" width="100%">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/learn-to-code1.jpg" width="100%">
 </p> 
 
 
