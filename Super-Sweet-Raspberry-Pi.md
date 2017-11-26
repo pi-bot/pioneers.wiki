@@ -1,4 +1,4 @@
-Whist it is very possible to program in C++ on the Raspberry Pi (along with many other languages), Python is perhaps the most popular language used and promoted for education with the Raspberry Pi. Python is also one of the few universal programming languages, and learning python along with C++, is considered an ideal foundation for learning computer science today. 
+Whist it is very possible to program in C++ on the Raspberry Pi (along with many other languages), Python is perhaps the most popular language that is used and promoted for education with the Raspberry Pi. Python is also one of the few universal programming languages, and learning python along with C++, is considered an ideal foundation for learning computer science today. 
 
 In contrast to C++, Python is described as a *higher-level* language, - meaning that it is closer to human language than machine code with a higher degree of technical abstraction. Many consider higher level languages such as python to be easier to learn and more effective for making useful applications quickly. 
 
