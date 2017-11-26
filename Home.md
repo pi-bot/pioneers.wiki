@@ -39,5 +39,4 @@ The other key reference book for the PiBot has been the excellent book :   [**Ex
 
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/Exploring-Raspberry-Pi.jpg" width="50%" margin="auto">
 
-This comprehensive book covers the key themes for learning in great detail and clarity. 
- 
+This comprehensive book covers the key themes for learning in great detail and clarity.  A link to the books companion website is found [here](http://exploringrpi.com/).
