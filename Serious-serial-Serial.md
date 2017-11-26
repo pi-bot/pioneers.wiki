@@ -9,7 +9,7 @@ Serial communication is the process of sending data sequentially *one bit at a t
 
 
 <p align="center">
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/SerialCommunication.png" width="90%" align="middle">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/synchronous_transmission1.jpg" width="90%" align="middle">
 </p>
 
 Just two signal lines are needed. The TXD **transmission** pin of the MCU is Connected to the RXD **receive** pin of the Raspberry Pi and vice versa.  This way there its possible to send data serially both ways. The **baud rate** is a measure of the data speed and for the PiBot this is set to be the maximum of **115200**. To give that some perspective that is about four A4 sheets of text per second, however, only about 1/10th of what would be required to stream something like audio. This is a reason why serial is generally used to communicate fairly light-weight data like commands and characters, whilst modern high-speed and parallel signal buses are preferred for other forms of data (e.g. audio-visual data and the internet.) 
