@@ -15,5 +15,5 @@ The **byte** exists as a grouping of 8 bits and was historically used to represe
 
 Two virtual AI agents hit [the news]( https://www.fastcodesign.com/90132632/ai-is-inventing-its-own-perfect-languages-should-we-let-it) recently for speaking to one another in a new language they created. 
 
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robotJoke.gif" width="60%" align="center">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robotJoke.gif" width="60%" align="middle">
 
