@@ -2,6 +2,12 @@ WIP !!!!!
 
 Whilst the previous guide showed how to send serial to the PiBot MCU without the Arduino IDE this guide will demonstrate how to also upload sketches without the Arduino IDE. 
 
+
+<p align="center">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/gui-vs-command-line-800x400.jpg" width="90%" align="middle">
+</p>
+
+
 ### Why no IDE?
 As learners progress with the Raspberry Pi a typical progression is to start using window Graphical User Interfaces less and command line interfaces more.  One advantage of this is that actions can be completed over light-weight interfaces remotely (.e.g. over SSH) and this, in itself,  can be useful for controlling robots. The second main advantage is **automation**.  This is because whatever commands are given in the CLI can also be transposed and run in scripts. In addition dynamic variables as well programmatic structures can be used in scripts and this can further add automation or artificial intelligence.  We can now consider what implications this may have for creating and uploading firmware to the PiBot.
 
