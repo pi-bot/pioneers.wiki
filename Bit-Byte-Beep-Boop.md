@@ -18,5 +18,6 @@ The *byte* is also the basic packet size for all **serial communications**.  As 
 
 ### Aside
 Two virtual AI agents hit [the news]( https://www.fastcodesign.com/90132632/ai-is-inventing-its-own-perfect-languages-should-we-let-it) recently for speaking to one another in a new language that they created.  Whist language between humans has always been fundamental to communication the same is true between humans and robots as well as robots and robots. As robots become more sophisticated, so too will their languages, and before we can master programming and interface languages it will be vital to know the basics well. 
-
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robotJoke.gif" width="50%" align="middle">
+<p align="center">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robotJoke.gif" width="60%" align="middle">
+</p>
