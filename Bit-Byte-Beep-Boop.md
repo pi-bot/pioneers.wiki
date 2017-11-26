@@ -2,6 +2,6 @@ Two virtual AI Agents hit [the news]( https://www.fastcodesign.com/90132632/ai-i
 ![alt-text-1](image1.png "title-1") ![alt-text-2](image2.png "title-2")
 
 
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robot-jokes-for-kids.jpg" width="30%" align="left"><img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robotJoke.gif" width="70%" align="left">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robot-jokes-for-kids.jpg" width="30%" align="left"><img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robotJoke.gif" width="60%" align="left">
 
 
