@@ -55,11 +55,13 @@
 
 [[Serious serial Serial]]
 
-[[piBot log of Analog ]]
+[[Serial and Sketches from the Command Line]]
 
-[[ Speaking Robot ]]
+[[PiBot log of Analog]]
 
-[[ Voice Commanding ]]
+[[ Speaking Robot]]
+
+[[ Voice Commanding]]
 
 ## Artificial Intelligence - Control with Automation?
 
