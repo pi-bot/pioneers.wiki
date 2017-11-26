@@ -24,6 +24,18 @@ As with C++ there are many and varied ways of learning Python.  It also helps if
 - **Simon Monk** also has written [Programming the Raspberry Pi](https://www.amazon.co.uk/Programming-Raspberry-Pi-Second-Getting/dp/1259587401) that appears to be most popular and well received with beginners. 
 - [Online Resources](https://wiki.python.org/moin/BeginnersGuide/Programmers) for beginners guides from [Python.org](https://www.python.org). Also their [Introductory Books page](https://wiki.python.org/moin/IntroductoryBooks) covers introductory books for python as well as specialists areas such as machine vision.
 
+## Learning Linux and Bash
+
+Not only does [Linux](https://en.wikipedia.org/wiki/Linux) have the widest user base for general computing (thanks to Android), it is also the leading operating system for servers, super-computers as well as small format computers like the Raspberry Pi.  (See link for full explanation and history.) 
+
+Linux and its command line shell Bash are important to learn for numerous technical professions and can open up a world of free and useful software for the hobbyist.  Here's a brief list of where to learn more about using linux and the bash command line:
+
+
+- [Bash Guide](http://guide.bash.academy/) from the Bash Academy - looks like a modern and direct way of learning bash/ (still in development)
+- [Learn Shell](http://www.learnshell.org/) An interactive introduction to using Bash.  [Here](https://www.cyberciti.biz/open-source/learning-bash-scripting-for-beginners/) is another comprehensive guide that is thorough but wordy. 
+- [Linux Tutorial](https://ryanstutorials.net/linuxtutorial/) by a seasoned teacher Ryan Chadwick. Well written and complete.
+
+
  <p align="center">
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/learn-to-code1.jpg" width="100%">
 </p> 
