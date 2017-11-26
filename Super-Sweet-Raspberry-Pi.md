@@ -2,7 +2,7 @@ Whist it is very possible to program in C++ on the Raspberry Pi (along with many
 
 In contrast to C++, Python is described as a *higher-level* language, - meaning that it is closer to human language than machine code with a higher degree of technical abstraction. Many consider higher level languages such as python to be easier to learn and more effective for making useful applications quickly. 
 
-With an environment for learning physical computing, robotics, and programming at both high and low levels the benefit with the PiBot is to offer a complete foundation and spring board.   
+With an environment for learning physical computing, robotics, and programming at both high and low levels the benefit with the PiBot is to offer a complete educational foundation and spring board for play.   
 
 Let's now interact with our circuit by using Python on the Raspberry Pi.
 
