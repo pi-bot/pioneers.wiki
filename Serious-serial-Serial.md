@@ -24,8 +24,8 @@ We can also use some basic program structures:
 ```bash
 while true;do sudo sh -c 'echo -n "Hello " >/dev/ttyS0';done
 ```
+N.B. Use Ctrl+C to break out of the loop!
 or:
-
 ```bash
 for i in $(seq 1 10);do sudo sh -c 'echo -n "Hello again! " >/dev/ttyS0';sleep 0.5;done
 ```
