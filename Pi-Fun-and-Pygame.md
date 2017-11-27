@@ -21,5 +21,9 @@ As you can imagine key-capture is an important area of computer game creation an
 - *d* FULL Speed 
 
 The plan will be to be able to change the *speed mode* independently of the direction commands. 
+TBC 
+
+Code working just need to implement the sending of modes:
+
 
 See [here](http://forum.arduino.cc/index.php?topic=196023.0) For someone wishing to do the same with the arduino and Raspberry Pi
