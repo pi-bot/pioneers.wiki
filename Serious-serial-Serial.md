@@ -7,12 +7,13 @@ As this page title implies there are several ways of communicating with the MCU 
 In actual fact there are several ways to send and receive serial data through the Raspberry Pi's interfaces and we'll cover a couple of new ones here.
 
 ### From the Command Line
-Any character or data can be sent to the MCU directly from the Linux command line. (Use the readSerial.ino sketch in the Arduino IDE and open it's serial console to see the serial output.)
+Any character or data can be sent to the MCU directly from the Linux command line. (As the previous guide use the **MovingAndShaking1.ino** sketch in order to take commands and give feedback from the serial interface.)
 
+From a command line any textual input can be directed through the serial interface. For example:
 ```bash
 sudo sh -c 'echo -n "Hi from Pi" >/dev/ttyS0'
 ```
-This demonstrates the Bash syntax for routing any text to its serial interface. We can also of course *pipe* any return value to the serial interface this way.
+We can also of course *pipe* any return value to the serial interface this way.
 
 ```bash
 sudo date >/dev/ttyS0'
