@@ -43,19 +43,24 @@
 [[Integrated Circuits]]
 
 
-# 02 Bring Robot 2 Life
+# 02 Bring Robot 2 Life 
+
+[[Serial for Breakfast and Super]]
+
+[[Moving and Shaking]]
+
+[[Serious serial Serial]]
+
+[[Pi Fun and Pygame]]
 
 [[PiBot Audio: making Sound]]
 
-[[Moving and Shaking]]
 
 [[Moving with Motor Control]]
 
 ## Extending Robot Powers
 
-[[Serious serial Serial]]
-
-[[Serial and Sketches from the Command Line]]
+[[Abstraction with Libraries]]
 
 [[PiBot log of Analog]]
 
@@ -67,12 +72,12 @@
 
 [[Intro to Control and Automation]]
 
-[[ Web App Interfaces ]]
-
 [[ Become a master with a slave]]
 
 
 # 03 Unleash Your Robot and Take Over the World!
+
+[[Serial and Sketches from the Command Line]]
 
 [[ Web App Interfaces ]]
 
