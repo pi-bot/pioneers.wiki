@@ -25,3 +25,7 @@ The PiBot breadboard and simple components will be used to **learn-by-doing** in
 Starting from the basics of controlling a single LED we'll progressively learn the foundations of electronics, computing, and  robotics before moving on higher level topics. The foundation will allow you to command every part of the robot whilst the higher level topics will bring you to cutting edge technology.  Please see and follow the exercises and content to the right >>>
 
 Exercises and pages marked in blue are complete. Pages marked in red are planned but not yet complete.  If you spot errors or have suggestions for improvement please get in touch!
+
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/robot-elephant-start.jpg" width="100%">
+
+
