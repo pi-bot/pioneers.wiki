@@ -8,7 +8,7 @@ A **P**roportional **I**ntegral **D**erivative controller is a common method for
 
 The weighted sum of these three actions is used to adjust the process via a control element such as the position of a control valve, a damper, or the power supplied to a heating element.  For the piBot's navigation the control factor is the power supplied to the left and right motor. 
 
-PID Controller Explained
+### PID Controller Explained
 There are a few terminology you should know before we proceed.
 
 **Error** – The error is the *measured amount* at which your system is away from a target value. For example, if your robot is going 3 mph but you want it to go 2 mph, the error is 3 mph-2 mph = 1 mph. Or suppose your robot is located at x=5 but you want it at x=7, then the error is 2. A control system cannot do anything if there is no error – think about it, if your robot is doing what you want, it would not need control!
