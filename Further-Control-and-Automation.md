@@ -1,15 +1,6 @@
 Whilst we've tackled a number of control loops we have not yet implemented any of the ultimate control methods in robotics. 
-We shall now though attempt through an Implementation of **PID control**.  Whilst its name of PR
+We shall now though attempt through an Implementation of **PID control**.  Whilst its acronym name of **Proportional Integral Derivative** may be enough to spook anyone, it does describe an excellent control method that is well worth learning.   This will be the most advanced part of engineering control incorporated into the PiBot and once achieved it will give a powerful method for controlling many kinds of dynamic systems.  
 
+Whilst we will use a heating element as a classic example we shall also implement a PID system for the robots motion and navigation system.  The hope is that we will then be able to navigate the robot through commands of speed, distance, and direction and leave the means and issues for achieving this to the underlying control systems.  What makes PID so powerful is that it creates systems for *delivering results*. As humans we can then keep our attention on the **what** without worrying about the **how**. 
 
-
-Fundamental Principles of Process Control
-
-Motivation and Terminology of Automatic Process Control
-The Components of a Control Loop
-Process Data, Dynamic Modeling and a Recipe for Profitable Control
-
-http://controlguru.com/the-components-of-a-control-loop/
-http://controlguru.com/the-components-of-a-control-loop/
-http://controlguru.com/process-data-dynamic-modeling-and-a-recipe-for-profitable-control/
-http://controlguru.com/motivation-and-terminology-of-automatic-process-control/
+AS with may aspects of robotics there are experts and resources out there that cover each subject completely.  For control and automation an excellent resource is found at Dr Cooper's [Control Guru](http://controlguru.com/).  At least the opening [articles](http://controlguru.com/the-components-of-a-control-loop) serve as a great overview of robust industrial strength control systems. 
