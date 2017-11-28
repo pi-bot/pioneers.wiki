@@ -12,7 +12,7 @@ The truth is that the structuring of code is important as well as a piece of cod
 The other advantage however is that that piece of code becomes **modular** and can be re-used and shared in a distinct and independent form.  As the PiBot's code gets more complex and extensive we'll increasingly use libraries and other means of abstraction to keep things manageable.  
 
 ### Creating Libraries
-In the PBmotorDriver Library there are good examples of using sketches with and without the use of libraries. Please feel free to copy the format for this for creating your own libraries. [Here(http://www.arduino-developer.com/arduino/libraries/creating-a-library) is also a concise guide for creating libraries for the arduino.  
+In the **PBmotorDriver** Library there are good examples of using sketches with and without the use of libraries. Please feel free to copy the format for this for creating your own libraries. [Here](http://www.arduino-developer.com/arduino/libraries/creating-a-library) is also a concise guide for creating libraries for the arduino.  
 
 
 [1](https://www.amazon.co.uk/Algorithms-Data-Structures-Niklaus-Wirth/dp/0130220051) ref - classic book: Algorithms+Data Structures + Programming.
