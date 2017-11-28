@@ -68,8 +68,7 @@
 
 [[PiBot log of Analog]]
 
-[ Make PiBot your Puppet ]]
-
+[[TBC]]
 
 ## Artificial Intelligence - Control with Automation?
 
@@ -81,7 +80,7 @@
 
 [[ Higher Level Navigation ]] 
 
-[[ Become a master: Let your robot do the work ]]
+[[ Becoming a Master with PiBot Puppetry ]]
 
 
 # 03 Unleash Your Robot and Take Over the World!
