@@ -1,4 +1,8 @@
-### 
+<p align="center">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/c3po-speech.jpg" width="90%" align="middle">
+</p>
+
+### Listening Robots 
 
 Verbal speech can be used to control information technology however up to now this has been impractical and difficult to implement with robots. The processing of speech accurately is complex and difficult however thanks to cloud computing and processing advances it is now practically possible even with the Raspberry Pi. 
 
@@ -10,3 +14,8 @@ Google Assistant and Alexa systems from amazon can now be implemented on the rob
 - https://github.com/cmusphinx/pocketsphinx-python
 - https://www.raspberrypi.org/forums/viewtopic.php?t=166883
 - https://github.com/watson-developer-cloud/raspberry-pi-speech-to-text
+
+<p align="center">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/doodle-speech-333.jpg" width="90%" align="middle">
+</p>
+
