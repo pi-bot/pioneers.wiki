@@ -22,15 +22,4 @@ There is a port to the Android google TTS engine that does a good job of transla
 sudo apt-get install libttspico-utils
 pico2wave -w botSpeech.wav "Twiddledum Twiddle deee, I'm a robot 1 2 3." && aplay botSpeech.wav
 ```
-You will notice that this software creates a wav file for every piece of speech uttered. This can be useful for repeated playbacks though may soon take up valueble space in other applications. It would be possible to store the files in memory or elsewhere and discard programmatically if needs be.
-
-### next steps...
-Google Assistant and Alexa systems from amazon can be implemented on the robot that can give good quality speech. What's more it can be used to control the system through speech. 
-
--  [Google SDK](https://developers.google.com/assistant/sdk/develop/python/)
--  [Alexa guide here] (https://lifehacker.com/the-simplest-way-to-build-a-raspberry-pi-powered-amazon-1794218212)
-- https://oscarliang.com/raspberry-pi-voice-recognition-works-like-siri/
-- https://github.com/cmusphinx/pocketsphinx-python
-- https://www.raspberrypi.org/forums/viewtopic.php?t=166883
-- https://github.com/watson-developer-cloud/raspberry-pi-speech-to-text
-Be great if any pioneers wanted to tackle any of the above!
+You will notice that this software creates a *wav* file for every piece of speech uttered. This can be useful for repeated playbacks though may soon take up valuable space in other applications. It would be possible to store the files in memory or elsewhere and discard programmatically if needs be.
