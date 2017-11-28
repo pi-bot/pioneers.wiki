@@ -4,3 +4,8 @@ We shall now though attempt through an Implementation of **PID control**.  Whils
 Whilst we will use a heating element as a classic example we shall also implement a PID system for the robots motion and navigation system.  The hope is that we will then be able to navigate the robot through commands of speed, distance, and direction and leave the means and issues for achieving this to the underlying control systems.  What makes PID so powerful is that it creates systems for *delivering results*. As humans we can then keep our attention on the **what** without worrying about the **how**. 
 
 AS with may aspects of robotics there are experts and resources out there that cover each subject completely.  For control and automation an excellent resource is found at Dr Cooper's [Control Guru](http://controlguru.com/).  At least the opening [articles](http://controlguru.com/the-components-of-a-control-loop) serve as a great overview of robust industrial strength control systems. 
+
+The best overview of PID and open and closed cotrol systems are found in the short video series by 
+
+[![Link to transistor video](https://img.youtube.com/vi/UR0hOmjaHp0/0.jpg)](https://www.youtube.com/watch?v=UR0hOmjaHp0)
+
