@@ -64,7 +64,7 @@
 
 [[ Controlling Loops ]]
 
-[[Abstraction with Libraries]]
+[[Abstraction and Modularization with Libraries]]
 
 [[PiBot log of Analog]]
 
