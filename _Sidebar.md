@@ -55,24 +55,33 @@
 
 [[PiBot Audio: making Sound]]
 
+[[ Speaking Robot]]
 
-[[Moving with Motor Control]]
+[[ Voice Commanding]]
+
 
 ## Extending Robot Powers
+
+[[ Controlling Loops ]]
 
 [[Abstraction with Libraries]]
 
 [[PiBot log of Analog]]
 
-[[ Speaking Robot]]
+[ Make PiBot your Puppet ]]
 
-[[ Voice Commanding]]
 
 ## Artificial Intelligence - Control with Automation?
 
 [[Intro to Control and Automation]]
 
-[[ Become a master with a slave]]
+[[ Closing the Loop ]]
+
+[[ Expert Control with PID ]] 
+
+[[ Higher Level Navigation ]] 
+
+[[ Become a master: Let your robot do the work ]]
 
 
 # 03 Unleash Your Robot and Take Over the World!
