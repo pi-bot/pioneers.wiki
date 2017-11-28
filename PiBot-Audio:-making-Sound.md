@@ -14,7 +14,7 @@ Giving the command: `alsamixer' in a terminal window will also open a sound util
 
 ## Robotic Sound
 
-Various projects and technologies have been used to bring the streaming of music and music generally to the Raspberry Pi. Like the [Pi Music Box](http://www.pimusicbox.com/) ( also so this [Wired Article](http://www.wired.co.uk/article/tutorial-raspberry-pi-vintage-radio)on the Pi Music Box.).  See [this](https://www.raspberrypi.org/documentation/usage/audio/) link   also to find out more about the audio from the Raspberry Pi foundation. 
+Various projects and technologies have been used to bring the streaming of music and music generally to the Raspberry Pi. Like the [Pi Music Box](http://www.pimusicbox.com/) (also see this related [Wired Article](http://www.wired.co.uk/article/tutorial-raspberry-pi-vintage-radio)on the Pi Music Box).  See [this](https://www.raspberrypi.org/documentation/usage/audio/) link also to find out more about the audio from the Raspberry Pi foundation. 
 
 For simple robotic applications alot can be done by playing back snippets of sound programmatically and I let Pioneers find out about this apart from this guide. Some of the most interesting possibilities exist in robotic speech however and this is covered next. 
 
