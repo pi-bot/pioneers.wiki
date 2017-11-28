@@ -13,17 +13,15 @@ A better interface for moving the robot will be have the movement modes implemen
 
 In order to do this we will take advantage of the **pygame** python library.  Pygame is a set of modules for creating games in python. It is widely used and often because its libraries also have many uses outside of gaming.  Two general areas in which it excels worth mentioning is the creation of simple graphical user interfaces, and the capturing and use of tactile feedback.  For this guide we will focus on the latter. 
 
-As you can imagine key-capture is an important area of computer game creation and the *Pygame* modules will be the simplest way for creating our robot navigation interface. As well as the key behavior described our more developed interface will also add some speed control into the U! through a selectible **speed multiplier**:
+As you can imagine key-capture is an important area of computer game creation and the *Pygame* modules will be the simplest way for creating our robot navigation interface. As well as the key behaviour described our more developed interface will also add some speed control into the U1 through four selectable **speed modes**:
   
-- *z* single speed 
-- *x* double speed
-- *c* triple speed 
-- *d* FULL Speed 
+- **1** *25% power*: slow 
+- **2** *50% power*: mid speed (default)
+- **3** *75% power*: fast 
+- **4** *100% power*: FULL Speed 
 
-The plan will be to be able to change the *speed mode* independently of the direction commands. 
-TBC 
+Review the commented **MovingAndShaking2.ino** sketch for the full details.  With this there are four more commands for now controlling the speed. There are also variables for balancing the speeds of the left and right motor. This is done by *trial and error* and by testing things out in practice you'll learn more about the control and behaviour of the motors. 
 
-Code working just need to implement the sending of modes:
+The corresponding python script: **pioneers/python/roboNavigator2.py** can be for an improved interface.
 
-
-See [here](http://forum.arduino.cc/index.php?topic=196023.0) For someone wishing to do the same with the arduino and Raspberry Pi
+We will go back to controlling the motors in the next chapter.  This will be to use the in-built encoders to develop a sophisticated automated control system for navigation. For now this guide will continue to help you bring your robot to life with a guide to using **sound** with your robot. 
