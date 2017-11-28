@@ -21,8 +21,8 @@ There are a few terminology you should know before we proceed.
 
 #### programming_PID_curve
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/pid_stepres.jpg" width="100%">
-
-
+The above curve shows what happens with varied  Integral constants and the below image for other various constants.
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/320px-Change_with_Kd.png" width="100%">
 
 The graphic shows the classic PID behavior as its constants are adjusted and improved. The most optimal setting is the one that *settles* in the leas amount of time.  
 
