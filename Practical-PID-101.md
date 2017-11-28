@@ -3,8 +3,8 @@
 A **P**roportional **I**ntegral **D**erivative controller is a common method for controlling robots and it's particulary important for people without knowledge of control theory.  The PID controller calculation/algorithm incorporates three constant parameters, and accordingly is sometimes called three-term control: 
 
 - **Proportional** (P) The proportional term is typically the error. This is usually the distance you want the robot to travel, or perhaps a temperature you want something to be at. The robot is at position A, but wants to be at B, so the P term is A – B.
-- **Integral** (I) The integral term is the accumulation of past errors over time (t). For example, your robot continually is on average off by a certain amount all the time, the I term will catch it. Lets say at t1 (time 1) the error was A, at t2 it was B, and at t3 it was C. The integral term would be A/t1 + B/t2 + C/t3.
-- **Derivative** (D) The derivative term is the change of error over time (t). For example, the error was C before and now its D, and *t* time has passed, then the derivative term is (C-D)/t. (tip: Use the timer on your micro-controller to calculate the time passed.)
+- **Integral** (I) The integral term is the accumulation of past errors over time (t). For example, your robot continually is on average off by a certain amount all the time, the **I** term will catch this. Lets say at **t1** (time 1) the error was *A*, at **t2** it was *B*, and at **t3** it was *C*. The integral term would be **A/t1 + B/t2 + C/t3**.
+- **Derivative** (D) The derivative term is the change of error over time (t). For example, the error was **C** before and now its **D**, and *t* time has passed, then the derivative term is **(C-D)/t**. (tip: Use the timer on your micro-controller to calculate the time passed.)
 
 The weighted sum of these three actions is used to adjust the process via a control element such as the position of a control valve, a damper, or the power supplied to a heating element.  For the piBot's navigation the control factor is the power supplied to the left and right motor. 
 
