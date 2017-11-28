@@ -1,0 +1,1 @@
+Please use the [PiBot Forum](http://pibot.org/forum/index.php?board=2.0) for the troubleshooting and support for issues.  If its more serious please email support@piboit.org.
