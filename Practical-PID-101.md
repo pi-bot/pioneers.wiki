@@ -17,7 +17,7 @@ There are a few terminology you should know before we proceed.
 
 #### Basic Equation
 
-`P*Kp + I*Ki + D*Kd`
+`Control Output = P*Kp + I*Ki + D*Kd`
 
 #### programming_PID_curve
 <img src="https://github.com/pi-bot/pioneers/blob/master/imgs/pid_stepres.jpg" width="100%">
