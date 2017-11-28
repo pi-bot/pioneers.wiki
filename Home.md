@@ -20,8 +20,8 @@ The **Learning** element is given by providing a series of practical exercises a
 The **have fun** element is being given some more thought and I hope Pioneers can also share fun and interesting things to do with their PiBot. I will focus more in this area once the core exercises and learning content is complete. 
 
 ### Course Approach
-The PiBot breadboard and simple components will be used to **learn-by-doing** in order to gain *robot powers* strong  enough to take over the world (or a least your living room). 
+The PiBot breadboard and simple components will be used to **learn-by-doing** in order to gain *robot powers* strong enough to take over the world (or a least your living room). 
 
-Starting from the basics of controlling a single LED we'll progressively learn each of the building blocks of electronics and how they are useful to robotics. This will then serve as a foundation in learning to command every part of the robot. Please see and follow the exercises and content to the right >>>
+Starting from the basics of controlling a single LED we'll progressively learn the foundations of electronics, computing, and  robotics before moving on higher level topics. The foundation will allow you to command every part of the robot whilst the higher level topics will bring you to cutting edge technology.  Please see and follow the exercises and content to the right >>>
 
 Exercises and pages marked in blue are complete. Pages marked in red are planned but not yet complete.  If you spot errors or have suggestions for improvement please get in touch!
