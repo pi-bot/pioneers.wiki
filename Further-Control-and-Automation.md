@@ -5,7 +5,7 @@ Whilst we will use a heating element as a classic example we shall also implemen
 
 AS with may aspects of robotics there are experts and resources out there that cover each subject completely.  For control and automation an excellent resource is found at Dr Cooper's [Control Guru](http://controlguru.com/).  At least the opening [articles](http://controlguru.com/the-components-of-a-control-loop) serve as a great overview of robust industrial strength control systems. 
 
-The best overview of PID and open and closed control systems are found in the short **brief introduction to PID** by Brian Douglas.
+The best overview of PID and open and closed control systems are found in the short **brief introduction to PID** by Brian Douglas. (see link below)
 
 [![Link to transistor video](https://img.youtube.com/vi/UR0hOmjaHp0/0.jpg)](https://www.youtube.com/watch?v=UR0hOmjaHp0)
 
