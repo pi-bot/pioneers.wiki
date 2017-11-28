@@ -96,8 +96,6 @@
 
 [[Bibliography]]
 
-[[PiBot Audio.   making Sound]]
-
 [[PiBot Pin Mapping & Pin Assignment]]
 
 [[Pulse Width Modulation]]
