@@ -62,7 +62,7 @@
 
 ## Extending Robot Powers
 
-[[ Controlling Loops ]]
+[[ Closing Control Loops ]]
 
 [[Abstraction and Modularization with Libraries]]
 
@@ -72,9 +72,7 @@
 
 ## Artificial Intelligence - Control with Automation?
 
-[[Intro to Control and Automation]]
-
-[[ Closing the Loop ]]
+[[Further Control and Automation]]
 
 [[ Expert Control with PID ]] 
 
