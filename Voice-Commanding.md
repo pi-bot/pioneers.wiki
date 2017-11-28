@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/c3po-speech.jpg" width="90%" align="middle">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/c3po-speech.jpg" width="100%" align="middle">
 </p>
 
 ### Listening Robots 
@@ -16,6 +16,6 @@ Google Assistant and Alexa systems from amazon can now be implemented on the rob
 - https://github.com/watson-developer-cloud/raspberry-pi-speech-to-text
 
 <p align="center">
-<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/doodle-speech-333.jpg" width="90%" align="middle">
+<img src="https://github.com/pi-bot/pioneers/blob/master/imgs/doodle-speech-333.jpg" width="70%" align="middle">
 </p>
 
