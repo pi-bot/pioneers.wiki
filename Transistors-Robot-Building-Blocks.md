@@ -6,9 +6,12 @@ The single transistor also remains useful in its own right and is commonly used 
 
 > A transistor is a semiconductor device used to amplify or switch electronic signals and electrical power. It is composed of semiconductor material usually with at least three terminals for connection to an external circuit. A voltage or current applied to one pair of the transistor's terminals controls the current through another pair of terminals. Because the controlled (output) power can be higher than the controlling (input) power, a transistor can amplify a signal. Today, some transistors are packaged individually, but many more are found embedded in integrated circuits.
 
-The supplied code examples are taken from the [sparkfun transistor guide](https://learn.sparkfun.com/tutorials/transistors) that present a good overview.  The following video also does a good job of explaining the BJT transistor clearly: 
+The supplied code examples are taken from the [sparkfun transistor guide](https://learn.sparkfun.com/tutorials/transistors) that present a good overview.  The following video also does a good job of explaining the BJT transistor clearly:
+ 
 <p align="center">
+
 [![Link to transistor video](https://img.youtube.com/vi/sRVvUkK0U80/0.jpg)](https://www.youtube.com/watch?v=sRVvUkK0U80)
+
 </p>
 
 In the kit there are two types of both **NPN** and **PNP** transistors :
