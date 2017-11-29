@@ -89,7 +89,7 @@
 
 [[ Remote Remote Control ]]
 
-[[ Pioneer Project Ideas and Support ]]
+[[ Extending your PiBot, Project Ideas Support ]]
 
 
 # References
