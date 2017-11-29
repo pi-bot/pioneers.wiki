@@ -89,7 +89,7 @@
 
 [[ Remote Remote Control ]]
 
-[[ Extending your PiBot, Project Ideas Support ]]
+[[ Extending your PiBot, Project Ideas and Support ]]
 
 
 # References
