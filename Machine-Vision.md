@@ -2,19 +2,17 @@
 Machine vision (MV) uses the automated analysis of pixels to extract useful data. In robotics typical applications can be for face recognition (inc the reading of emotions),  object identification and tracking, and obstacle avoidance and navigation.  Machine vision is a term encompassing a large number of technologies, software and hardware products, integrated systems, actions, methods and expertise.[1](https://en.wikipedia.org/wiki/Machine_vision).
 
 There are two main approaches for implementing Machine Vision on the PiBot
-- Using [open cv] directly on the Raspberry Pi.
+- Using [open cv](https://www.opencv.org) directly on the Raspberry Pi.
 - Connecting with independent Machine Vision Modules 
 
 Implementing machine vision is a big topic and is pretty involving if the subject is to be understand in any detail.  An aim is to implement a few couple of useful applications on the PiBot and please get involved if you would like to Pioneer these for the PiBot project. One example would be to have the robot follow a colored object. (involves basic identification of the object, extract its position in the image frame, and use this data to rotate the robot until the object is moved toward the center.)
 
 ## Machine vision with Open CV 
 Open CV is a set of open source modules and libraries for implementing machine vision on the Raspberry Pi 3 and its HD camera. There are several guides on-line for installing and using this for things like face recognition.
--[Raspbian Stretch: Install OpenCV 3 + Python on your Raspberry Pi](https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/)
--Ben Heck’s Guide to Auto Tracking Camera - [Pt1]()[pt1](https://www.youtube.com/watch?v=NxlqawCnX3s)
+ - [Raspbian Stretch: Install OpenCV 3 + Python on your Raspberry Pi](https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/)
+ - Ben Heck’s Guide to Auto Tracking Camera - [Pt1]()[pt1](https://www.youtube.com/watch?v=NxlqawCnX3s)
  [pt2](https://www.youtube.com/watch?v=ljNE1D995Wo),
-
-
--[Raspberry Pi 3 For Computer Vision](http://bennycheung.github.io/raspberry-pi-3-for-computer-vision)
+ - [Raspberry Pi 3 For Computer Vision](http://bennycheung.github.io/raspberry-pi-3-for-computer-vision)
 
 ## Machine Vision using dedicated vision modules
 
