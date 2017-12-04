@@ -68,7 +68,11 @@
 
 [[PiBot log of Analog]]
 
+[[Machine Vision]]
+
 [[TBC]]
+
+
 
 ## Artificial Intelligence - Control with Automation?
 
